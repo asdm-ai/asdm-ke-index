@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "build-v1",
+  "configured": true,
+  "mode": "source",
+  "fallback": true,
+  "reason": "compile-failed",
+  "tool": "gradle",
+  "jdk": 25,
+  "root": ".",
+  "javaHome": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/25.0.5-2/x64",
+  "javaVersion": "25.0.5.1",
+  "javapVersion": "25.0.5.1",
+  "httpRepositories": null,
+  "transientRetry": null,
+  "command": [
+    [
+      "./gradlew",
+      "--no-daemon",
+      "-q",
+      "--console=plain",
+      "compileJava"
+    ],
+    [
+      "./gradlew",
+      "--no-daemon",
+      "-q",
+      "--console=plain",
+      "compileTestJava"
+    ]
+  ],
+  "exitCode": 1,
+  "testExitCode": null,
+  "classFiles": {
+    "main": 0,
+    "test": 0,
+    "other": 0
+  },
+  "durationSec": {
+    "compile": 75,
+    "testCompile": 0
+  },
+  "logTail": [
+    "",
+    "FAILURE: Build failed with an exception.",
+    "",
+    "* Where:",
+    "Build file '/home/runner/work/_temp/clone-buckets/fineract/build.gradle' line: 154",
+    "",
+    "* What went wrong:",
+    "A problem occurred evaluating root project 'fineract'.",
+    "> couldn't find matching tag in shallow git repository",
+    "",
+    "* Try:",
+    "> Run with --stacktrace option to get the stack trace.",
+    "> Run with --info or --debug option to get more log output.",
+    "> Get more help at https://help.gradle.org.",
+    "",
+    "BUILD FAILED in 1m 13s"
+  ]
+}
