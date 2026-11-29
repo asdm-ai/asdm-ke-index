@@ -5,13 +5,13 @@
   "repo": "ruoyi-vue-pro",
   "sourceId": "ruoyi-vue-pro",
   "snapshot": {
-    "snapshotId": "2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
+    "snapshotId": "129fe355-436f-4afe-a7fc-bce21b5e0b8c",
     "status": "complete",
-    "sourceVersion": "e34c0f22dc542bd36aebc65afa4dd4ac81c88863",
-    "sourceHead": "e34c0f22dc542bd36aebc65afa4dd4ac81c88863",
-    "objectCount": 52545,
-    "linkCount": 259063,
-    "completedAt": "2026-11-27T11:25:17.659Z"
+    "sourceVersion": "b83aa63283243439de3fbb7a515e2a8b90c6dbc4",
+    "sourceHead": "b83aa63283243439de3fbb7a515e2a8b90c6dbc4",
+    "objectCount": 56647,
+    "linkCount": 282802,
+    "completedAt": "2026-11-29T12:55:02.036Z"
   },
   "cliVersion": "0.3.10",
   "metrics": {
@@ -25,9 +25,9 @@
       "numerator": 21,
       "denominator": 43,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Table --all --field id,name,matchedEntityClass --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace,mappedTableIds --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Table --all --field id,name,matchedEntityClass --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace,mappedTableIds --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ]
     },
     "A4": {
@@ -40,9 +40,9 @@
       "numerator": 22,
       "denominator": 43,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Table --all --field id,name,matchedEntityClass --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace,mappedTableIds --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Table --all --field id,name,matchedEntityClass --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace,mappedTableIds --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "evidence": {
         "mapperEdgeOnly": 0,
@@ -56,14 +56,14 @@
       "label": "循环依赖密度（后端）",
       "domain": "B",
       "direction": "lower-better",
-      "value": 0.156822,
-      "numerator": 454,
-      "denominator": 2895,
+      "value": 0.164205,
+      "numerator": 478,
+      "denominator": 2911,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Package --all --field id,dependsOnPackageIds --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Package --all --field id,dependsOnPackageIds --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
-      "sccCount": 78,
+      "sccCount": 76,
       "sccs": [
         {
           "size": 47,
@@ -115,6 +115,53 @@
             "pkg:cn.iocoder.yudao.module.iot.gateway.service.auth",
             "pkg:cn.iocoder.yudao.module.iot.gateway.service.device.message",
             "pkg:cn.iocoder.yudao.module.iot.gateway.service.device.spool"
+          ]
+        },
+        {
+          "size": 42,
+          "members": [
+            "pkg:cn.iocoder.yudao.module.ai1.dal.dataobject.agent",
+            "pkg:cn.iocoder.yudao.module.ai1.dal.dataobject.creation.image",
+            "pkg:cn.iocoder.yudao.module.ai1.dal.dataobject.creation.video",
+            "pkg:cn.iocoder.yudao.module.ai1.dal.dataobject.knowledge",
+            "pkg:cn.iocoder.yudao.module.ai1.dal.dataobject.model",
+            "pkg:cn.iocoder.yudao.module.ai1.dal.dataobject.session",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.config",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.asr",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.asr.baidu",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.asr.deepseek",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.asr.tencent",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.asr.tongyi",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.baidu",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.deepseek",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.doubao",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.gemini",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.grok",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.minimax",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.openai",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.speech",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.tencent",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.tencent.api",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.model.tongyi",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.ocr",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.ocr.baidu",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.ocr.deepseek",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.ocr.siliconflow",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.ocr.tencent",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.ocr.tongyi",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.ocr.volcengine",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.rerank",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.rerank.tongyi",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.video",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.video.doubao",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.video.jimeng",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.video.kling",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.video.minimax",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.video.tongyi",
+            "pkg:cn.iocoder.yudao.module.ai1.framework.ai.core.video.veo",
+            "pkg:cn.iocoder.yudao.module.ai1.tool.function",
+            "pkg:cn.iocoder.yudao.module.ai1.util"
           ]
         },
         {
@@ -268,22 +315,23 @@
           ]
         },
         {
-          "size": 14,
+          "size": 15,
           "members": [
-            "pkg:cn.iocoder.yudao.module.bpm.convert.definition",
-            "pkg:cn.iocoder.yudao.module.bpm.convert.task",
-            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable",
-            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.config",
-            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.behavior",
-            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.candidate",
-            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.candidate.strategy.other",
-            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.candidate.strategy.user",
-            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.listener",
-            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.util",
-            "pkg:cn.iocoder.yudao.module.bpm.service.comment",
-            "pkg:cn.iocoder.yudao.module.bpm.service.definition",
-            "pkg:cn.iocoder.yudao.module.bpm.service.task",
-            "pkg:cn.iocoder.yudao.module.bpm.service.task.listener"
+            "pkg:cn.iocoder.yudao.module.ai1.controller.admin.session.vo.message",
+            "pkg:cn.iocoder.yudao.module.ai1.dal.mysql.session",
+            "pkg:cn.iocoder.yudao.module.ai1.service.agent",
+            "pkg:cn.iocoder.yudao.module.ai1.service.knowledge",
+            "pkg:cn.iocoder.yudao.module.ai1.service.knowledge.index",
+            "pkg:cn.iocoder.yudao.module.ai1.service.knowledge.index.splitter",
+            "pkg:cn.iocoder.yudao.module.ai1.service.knowledge.search",
+            "pkg:cn.iocoder.yudao.module.ai1.service.mcp",
+            "pkg:cn.iocoder.yudao.module.ai1.service.memory",
+            "pkg:cn.iocoder.yudao.module.ai1.service.model",
+            "pkg:cn.iocoder.yudao.module.ai1.service.session",
+            "pkg:cn.iocoder.yudao.module.ai1.service.session.runtime",
+            "pkg:cn.iocoder.yudao.module.ai1.service.skill",
+            "pkg:cn.iocoder.yudao.module.ai1.tool",
+            "pkg:cn.iocoder.yudao.module.ai1.tool.skill"
           ]
         },
         {
@@ -308,6 +356,24 @@
         {
           "size": 13,
           "members": [
+            "pkg:cn.iocoder.yudao.module.bpm.convert.definition",
+            "pkg:cn.iocoder.yudao.module.bpm.convert.task",
+            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable",
+            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.config",
+            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.behavior",
+            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.candidate",
+            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.candidate.strategy.other",
+            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.candidate.strategy.user",
+            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.listener",
+            "pkg:cn.iocoder.yudao.module.bpm.framework.flowable.core.util",
+            "pkg:cn.iocoder.yudao.module.bpm.service.comment",
+            "pkg:cn.iocoder.yudao.module.bpm.service.definition",
+            "pkg:cn.iocoder.yudao.module.bpm.service.task"
+          ]
+        },
+        {
+          "size": 13,
+          "members": [
             "pkg:cn.iocoder.yudao.module.system.api.sms",
             "pkg:cn.iocoder.yudao.module.system.controller.admin.auth",
             "pkg:cn.iocoder.yudao.module.system.controller.admin.user.vo.user",
@@ -321,37 +387,6 @@
             "pkg:cn.iocoder.yudao.module.system.service.sms",
             "pkg:cn.iocoder.yudao.module.system.service.tenant",
             "pkg:cn.iocoder.yudao.module.system.service.user"
-          ]
-        },
-        {
-          "size": 11,
-          "members": [
-            "pkg:cn.iocoder.yudao.module.ai.dal.dataobject.image",
-            "pkg:cn.iocoder.yudao.module.ai.dal.dataobject.knowledge",
-            "pkg:cn.iocoder.yudao.module.ai.dal.dataobject.model",
-            "pkg:cn.iocoder.yudao.module.ai.dal.dataobject.video",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.config",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model.gemini",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model.grok",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model.openai",
-            "pkg:cn.iocoder.yudao.module.ai.tool.function",
-            "pkg:cn.iocoder.yudao.module.ai.util"
-          ]
-        },
-        {
-          "size": 10,
-          "members": [
-            "pkg:cn.iocoder.yudao.module.ai1.harness.memory",
-            "pkg:cn.iocoder.yudao.module.ai1.harness.rag",
-            "pkg:cn.iocoder.yudao.module.ai1.harness.session",
-            "pkg:cn.iocoder.yudao.module.ai1.harness.skill",
-            "pkg:cn.iocoder.yudao.module.ai1.service.agent",
-            "pkg:cn.iocoder.yudao.module.ai1.service.knowledge",
-            "pkg:cn.iocoder.yudao.module.ai1.service.memory",
-            "pkg:cn.iocoder.yudao.module.ai1.service.model",
-            "pkg:cn.iocoder.yudao.module.ai1.service.session",
-            "pkg:cn.iocoder.yudao.module.ai1.service.skill"
           ]
         },
         {
@@ -397,18 +432,6 @@
           ]
         },
         {
-          "size": 7,
-          "members": [
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.video",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.video.doubao",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.video.jimeng",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.video.kling",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.video.minimax",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.video.tongyi",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.video.veo"
-          ]
-        },
-        {
           "size": 6,
           "members": [
             "pkg:cn.iocoder.yudao.framework.apilog.core.filter",
@@ -444,23 +467,23 @@
         {
           "size": 6,
           "members": [
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model.baidu",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model.doubao",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model.minimax",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model.speech",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model.tencent.api",
-            "pkg:cn.iocoder.yudao.module.ai.framework.ai.core.model.tongyi"
-          ]
-        },
-        {
-          "size": 6,
-          "members": [
             "pkg:cn.iocoder.yudao.module.member.controller.app.auth",
             "pkg:cn.iocoder.yudao.module.member.controller.app.user",
             "pkg:cn.iocoder.yudao.module.member.convert.auth",
             "pkg:cn.iocoder.yudao.module.member.service.auth",
             "pkg:cn.iocoder.yudao.module.member.service.level",
             "pkg:cn.iocoder.yudao.module.member.service.user"
+          ]
+        },
+        {
+          "size": 6,
+          "members": [
+            "pkg:cn.iocoder.yudao.module.report.controller.admin.ajreport.excel",
+            "pkg:cn.iocoder.yudao.module.report.controller.admin.ajreport.share",
+            "pkg:cn.iocoder.yudao.module.report.service.ajreport.dashboard",
+            "pkg:cn.iocoder.yudao.module.report.service.ajreport.excel",
+            "pkg:cn.iocoder.yudao.module.report.service.ajreport.report",
+            "pkg:cn.iocoder.yudao.module.report.service.ajreport.share"
           ]
         },
         {
@@ -491,24 +514,6 @@
             "pkg:cn.iocoder.yudao.module.fms.service.ledger",
             "pkg:cn.iocoder.yudao.module.fms.service.report",
             "pkg:cn.iocoder.yudao.module.fms.service.voucher"
-          ]
-        },
-        {
-          "size": 4,
-          "members": [
-            "pkg:cn.iocoder.yudao.module.ai.dal.dataobject.chat",
-            "pkg:cn.iocoder.yudao.module.ai.dal.dataobject.mindmap",
-            "pkg:cn.iocoder.yudao.module.ai.dal.dataobject.requestlog",
-            "pkg:cn.iocoder.yudao.module.ai.dal.dataobject.write"
-          ]
-        },
-        {
-          "size": 4,
-          "members": [
-            "pkg:cn.iocoder.yudao.module.ai.service.knowledge",
-            "pkg:cn.iocoder.yudao.module.ai.service.model",
-            "pkg:cn.iocoder.yudao.module.ai.service.skill",
-            "pkg:cn.iocoder.yudao.module.ai.tool.skill"
           ]
         },
         {
@@ -607,6 +612,14 @@
         {
           "size": 3,
           "members": [
+            "pkg:cn.iocoder.yudao.module.ai1.dal.dataobject.creation.mindmap",
+            "pkg:cn.iocoder.yudao.module.ai1.dal.dataobject.creation.write",
+            "pkg:cn.iocoder.yudao.module.ai1.dal.dataobject.requestlog"
+          ]
+        },
+        {
+          "size": 3,
+          "members": [
             "pkg:cn.iocoder.yudao.module.hrm.dal.dataobject.employee.info",
             "pkg:cn.iocoder.yudao.module.hrm.dal.dataobject.recruit.candidate",
             "pkg:cn.iocoder.yudao.module.hrm.dal.dataobject.recruit.post"
@@ -693,6 +706,14 @@
           ]
         },
         {
+          "size": 3,
+          "members": [
+            "pkg:cn.iocoder.yudao.module.report.dal.dataobject.ajreport.dashboard",
+            "pkg:cn.iocoder.yudao.module.report.dal.dataobject.ajreport.excel",
+            "pkg:cn.iocoder.yudao.module.report.dal.dataobject.ajreport.report"
+          ]
+        },
+        {
           "size": 2,
           "members": [
             "pkg:cn.iocoder.yudao.framework.common.exception",
@@ -765,29 +786,22 @@
         {
           "size": 2,
           "members": [
-            "pkg:cn.iocoder.yudao.module.ai.controller.admin.image",
-            "pkg:cn.iocoder.yudao.module.ai.service.image"
+            "pkg:cn.iocoder.yudao.module.ai1.controller.admin.creation.image",
+            "pkg:cn.iocoder.yudao.module.ai1.service.creation.image"
           ]
         },
         {
           "size": 2,
           "members": [
-            "pkg:cn.iocoder.yudao.module.ai.controller.admin.music",
-            "pkg:cn.iocoder.yudao.module.ai.service.music"
+            "pkg:cn.iocoder.yudao.module.ai1.controller.admin.creation.music",
+            "pkg:cn.iocoder.yudao.module.ai1.service.creation.music"
           ]
         },
         {
           "size": 2,
           "members": [
-            "pkg:cn.iocoder.yudao.module.ai.controller.admin.video",
-            "pkg:cn.iocoder.yudao.module.ai.service.video"
-          ]
-        },
-        {
-          "size": 2,
-          "members": [
-            "pkg:cn.iocoder.yudao.module.ai1.harness.mcp",
-            "pkg:cn.iocoder.yudao.module.ai1.service.mcp"
+            "pkg:cn.iocoder.yudao.module.ai1.controller.admin.creation.video",
+            "pkg:cn.iocoder.yudao.module.ai1.service.creation.video"
           ]
         },
         {
@@ -877,8 +891,8 @@
         {
           "size": 2,
           "members": [
-            "pkg:cn.iocoder.yudao.module.report.framework.ureport2.core.provider",
-            "pkg:cn.iocoder.yudao.module.report.service.ureport2"
+            "pkg:cn.iocoder.yudao.module.report.controller.admin.ajreport.dataset",
+            "pkg:cn.iocoder.yudao.module.report.service.ajreport.dataset"
           ]
         },
         {
@@ -917,12 +931,12 @@
       "label": "包依赖密度",
       "domain": "B",
       "direction": "interval",
-      "value": 5.1254,
-      "numerator": 14838,
-      "denominator": 2895,
+      "value": 5.2446,
+      "numerator": 15267,
+      "denominator": 2911,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Package --all --field id,dependsOnPackageIds --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Package --all --field id,dependsOnPackageIds --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ]
     },
     "B1.frontend": {
@@ -935,8 +949,8 @@
       "numerator": 0,
       "denominator": 5,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Module --all --field id,importedModuleIds --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Module --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Module --all --field id,importedModuleIds --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Module --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "sccCount": 0
     },
@@ -946,40 +960,40 @@
       "label": "巨型类占比",
       "domain": "B",
       "direction": "lower-better",
-      "value": 0.01789,
-      "numerator": 127,
-      "denominator": 7099,
+      "value": 0.024275,
+      "numerator": 180,
+      "denominator": 7415,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Class --all --field id,lineCount --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Class --all --field id,lineCount --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "threshold": "lineCount > 500",
       "top": [
         {
-          "lineCount": 1811,
+          "lineCount": 5574,
+          "id": "cls:cn.iocoder.yudao.module.report.service.ajreport.dataset.AjDataSetServiceImplTest"
+        },
+        {
+          "lineCount": 2185,
+          "id": "cls:cn.iocoder.yudao.module.report.service.ajreport.excel.AjExcelServiceImplTest"
+        },
+        {
+          "lineCount": 2128,
+          "id": "cls:cn.iocoder.yudao.module.report.framework.ajreport.core.datasource.jdbc.AjSqlXmlTemplate"
+        },
+        {
+          "lineCount": 2070,
+          "id": "cls:cn.iocoder.yudao.module.report.framework.ajreport.core.excel.AjXlsExportUtil"
+        },
+        {
+          "lineCount": 1917,
           "id": "cls:cn.iocoder.yudao.module.pay.service.order.PayOrderServiceTest"
-        },
-        {
-          "lineCount": 1781,
-          "id": "cls:cn.iocoder.yudao.module.fms.service.ledger.FmsLedgerServiceImpl"
-        },
-        {
-          "lineCount": 1735,
-          "id": "cls:cn.iocoder.yudao.module.pay.service.refund.PayRefundServiceTest"
-        },
-        {
-          "lineCount": 1713,
-          "id": "cls:cn.iocoder.yudao.module.bpm.service.task.BpmTaskServiceImpl"
-        },
-        {
-          "lineCount": 1587,
-          "id": "cls:cn.iocoder.yudao.module.hrm.service.employee.info.HrmEmployeeServiceImplTest"
         }
       ],
       "crossCheck": {
-        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "serverCount": 127,
+        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "serverCount": 180,
         "match": true
       }
     },
@@ -993,8 +1007,8 @@
       "numerator": 0,
       "denominator": 1,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Component --all --field id,referencedComponentIds,isGlobal --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Component --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Component --all --field id,referencedComponentIds,isGlobal --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Component --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "globalRegistrationRatio": 0.0
     },
@@ -1005,10 +1019,10 @@
       "domain": "C",
       "direction": "lower-better",
       "value": 3,
-      "denominator": 26236,
+      "denominator": 29835,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,lineCount,complexity --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,lineCount,complexity --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "percentiles": {
         "p25": 1,
@@ -1016,12 +1030,12 @@
         "p75": 2,
         "p90": 3
       },
-      "mean": 1.7136,
+      "mean": 1.7696,
       "max": 61,
       "top": [
         {
           "cyclomaticComplexity": 61,
-          "id": "mtd:cn.iocoder.yudao.module.ai.framework.ai.core.video.doubao.DouBaoSeedanceVideoApi.buildRequestBody(:DouBaoSeedanceVideoRequest)"
+          "id": "mtd:cn.iocoder.yudao.module.ai1.framework.ai.core.video.doubao.DouBaoSeedanceVideoApi.buildRequestBody(:DouBaoSeedanceVideoRequest)"
         },
         {
           "cyclomaticComplexity": 56,
@@ -1029,20 +1043,20 @@
         },
         {
           "cyclomaticComplexity": 46,
-          "id": "mtd:cn.iocoder.yudao.module.ai.service.drama.AiDramaCanvasServiceImpl.validateDirectorDocument(:JsonNode)"
+          "id": "mtd:cn.iocoder.yudao.module.ai1.service.creation.drama.AiDramaCanvasServiceImpl.validateDirectorDocument(:JsonNode)"
+        },
+        {
+          "cyclomaticComplexity": 43,
+          "id": "mtd:cn.iocoder.yudao.module.report.framework.ajreport.core.datasource.http.AjHttpExecutorTest.setUp"
         },
         {
           "cyclomaticComplexity": 41,
           "id": "mtd:cn.iocoder.yudao.module.oa.service.file.OaFileNodeServiceImpl.getFileNodePage(:OaFileNodePageReqVO:Long)"
-        },
-        {
-          "cyclomaticComplexity": 34,
-          "id": "mtd:cn.iocoder.yudao.framework.mybatis.core.interceptor.ForUpdateInnerInterceptor.rewriteForSqlServer(:String:boolean)"
         }
       ],
       "crossCheck": {
-        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "serverCount": 26236,
+        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "serverCount": 29835,
         "match": true
       }
     },
@@ -1052,40 +1066,40 @@
       "label": "测试方法占比",
       "domain": "C",
       "direction": "higher-better",
-      "value": 0.17449,
-      "numerator": 7111,
-      "denominator": 40753,
+      "value": 0.196778,
+      "numerator": 8758,
+      "denominator": 44507,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,isTest,testType --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,isTest,testType --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "testTypes": {
-        "UnitTest": 7111
+        "UnitTest": 8758
       },
       "calibers": {
         "allMethods": {
-          "value": 0.17449,
-          "numerator": 7111,
-          "denominator": 40753
+          "value": 0.196778,
+          "numerator": 8758,
+          "denominator": 44507
         },
         "sourceAnchored": {
-          "value": 0.270648,
-          "numerator": 7111,
-          "denominator": 26274
+          "value": 0.293116,
+          "numerator": 8758,
+          "denominator": 29879
         }
       },
       "methodComposition": {
-        "all": 40753,
-        "sourceAnchored": 26274,
-        "noSourceBody": 14479,
-        "tests": 7111,
+        "all": 44507,
+        "sourceAnchored": 29879,
+        "noSourceBody": 14628,
+        "tests": 8758,
         "testsNotAnchored": 0
       },
       "scanMode": "bytecode",
       "crossCheck": {
-        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "serverCount": 7111,
+        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "serverCount": 8758,
         "match": true
       }
     },
@@ -1095,45 +1109,45 @@
       "label": "巨型方法占比",
       "domain": "C",
       "direction": "lower-better",
-      "value": 0.001637,
-      "numerator": 43,
-      "denominator": 26274,
+      "value": 0.002175,
+      "numerator": 65,
+      "denominator": 29879,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount>80' --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount=0' --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,lineCount --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount>80' --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount=0' --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,lineCount --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "threshold": "lineCount > 80",
       "excludedFromDenominator": {
-        "lineCountIsZero": 14479,
+        "lineCountIsZero": 14628,
         "lineCountIsNull": 0
       },
       "top": [
         {
+          "lineCount": 189,
+          "id": "mtd:cn.iocoder.yudao.module.fms.service.report.FmsReportTemplateServiceTest.buildBalanceSheetTemplates"
+        },
+        {
+          "lineCount": 176,
+          "id": "mtd:cn.iocoder.yudao.module.report.framework.ajreport.core.datasource.http.AjHttpExecutorTest.setUp"
+        },
+        {
+          "lineCount": 159,
+          "id": "mtd:cn.iocoder.yudao.module.ai1.service.knowledge.search.AiKnowledgeSearchServiceImpl.searchKnowledgeChunk(:AiKnowledgeChunkSearchReqBO)"
+        },
+        {
           "lineCount": 147,
-          "id": "mtd:cn.iocoder.yudao.module.ai.framework.ai.core.video.doubao.DouBaoSeedanceVideoApi.buildRequestBody(:DouBaoSeedanceVideoRequest)"
+          "id": "mtd:cn.iocoder.yudao.module.ai1.framework.ai.core.video.doubao.DouBaoSeedanceVideoApi.buildRequestBody(:DouBaoSeedanceVideoRequest)"
         },
         {
           "lineCount": 144,
-          "id": "mtd:cn.iocoder.yudao.module.ai.service.video.AiVideoServiceImpl.doBuildSubmitter(:AiVideoDO:AiApiKeyDO)"
-        },
-        {
-          "lineCount": 138,
-          "id": "mtd:cn.iocoder.yudao.module.bpm.service.task.BpmTaskServiceImpl.processTaskAssigned(:Task)"
-        },
-        {
-          "lineCount": 133,
-          "id": "mtd:cn.iocoder.yudao.module.system.framework.justauth.core.AuthRequestFactory.getDefaultRequest(:String)"
-        },
-        {
-          "lineCount": 128,
-          "id": "mtd:cn.iocoder.yudao.module.mes.service.wm.batch.MesWmBatchServiceImpl.getOrGenerateBatchCode(:MesWmBatchGenerateReqVO)"
+          "id": "mtd:cn.iocoder.yudao.module.ai1.service.creation.video.AiVideoServiceImpl.doBuildSubmitter(:AiVideoDO:AiModelProviderDO)"
         }
       ],
       "crossCheck": {
-        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount>80' --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "serverCount": 43,
+        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount>80' --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "serverCount": 65,
         "match": true
       }
     },
@@ -1143,31 +1157,31 @@
       "label": "规模画像",
       "domain": "D",
       "direction": "none",
-      "value": 52545,
+      "value": 56647,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" snapshot list --repo ruoyi-vue-pro",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Repository --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Interface --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Dependency --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Mapper --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Module --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Component --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Function --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Store --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Route --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Repository --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Interface --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Dependency --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Mapper --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Module --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Component --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Function --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Store --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Route --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "typeCounts": {
         "Repository": 1,
-        "Package": 2895,
-        "Class": 7099,
-        "Interface": 1522,
-        "Method": 40753,
-        "Dependency": 210,
+        "Package": 2911,
+        "Class": 7415,
+        "Interface": 1543,
+        "Method": 44507,
+        "Dependency": 205,
         "Table": 43,
         "Mapper": 8,
         "Module": 5,
@@ -1177,59 +1191,137 @@
         "Route": 0,
         "ApiEndpoint": 0
       },
-      "linkCount": 259063,
+      "linkCount": 282802,
       "scale": {
         "collectedBy": "scan",
-        "sourceHead": "e34c0f22dc542bd36aebc65afa4dd4ac81c88863",
+        "sourceHead": "b83aa63283243439de3fbb7a515e2a8b90c6dbc4",
         "method": "文件清单 = git ls-files（tracked）；files.total 剔除分析器跳过目录（target/build/dist/node_modules 等，与分析器 SKIP_DIRS 逐项对齐）与符号链接等非普通文件，与分析器 Repository.fileCount 同口径；二进制 = 首 8000 字节含 NUL；行数 = 文本文件物理行数（LF 计数，末行无换行符计 1 行），含注释与空行，非 SLOC；语言按扩展名归类，未命中归 other；规模参照以 java 为主指标",
-        "fileCount": 9710,
-        "javaFiles": 8161,
-        "lineCount": 1024622,
-        "javaLines": 798916,
+        "fileCount": 9875,
+        "javaFiles": 8330,
+        "lineCount": 1108839,
+        "javaLines": 881751,
         "files": {
-          "tracked": 9716,
-          "skippedByAnalyzerDirs": 6,
+          "tracked": 9882,
+          "skippedByAnalyzerDirs": 7,
           "nonRegular": 0,
-          "total": 9710,
-          "text": 9564,
+          "total": 9875,
+          "text": 9729,
           "binary": 146
         },
         "filesByLanguage": {
-          "java": 8161,
-          "json": 67,
-          "markdown": 44,
-          "other": 1103,
+          "java": 8330,
+          "json": 69,
+          "markdown": 45,
+          "other": 1099,
           "python": 2,
           "shell": 9,
-          "sql": 61,
+          "sql": 59,
           "template": 106,
           "typescript": 4,
           "vue": 1,
-          "xml": 118,
+          "xml": 117,
           "yaml": 34
         },
         "linesByLanguage": {
-          "java": 798916,
-          "json": 4540,
-          "markdown": 1503,
-          "other": 83801,
+          "java": 881751,
+          "json": 4622,
+          "markdown": 1584,
+          "other": 83023,
           "python": 6518,
           "shell": 542,
-          "sql": 96184,
-          "template": 20613,
+          "sql": 96964,
+          "template": 21852,
           "typescript": 213,
           "vue": 248,
-          "xml": 8605,
-          "yaml": 2939
+          "xml": 8552,
+          "yaml": 2970
         },
-        "bytes": 74128054,
+        "bytes": 78692829,
         "commands": [
           "python3 scripts/repo-scale.py --repo <clone> --out <file>  # scan-one.sh clone 后 / scale-backfill.py 检出 snapshot.sourceHead 后执行",
-          "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Repository --all --field id,fileCount --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+          "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Repository --all --field id,fileCount --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
         ],
-        "serverFileCount": 9732,
+        "serverFileCount": 9897,
         "fileCountMatch": false,
         "fileCountMatchNote": "CI 侧与分析器 Repository.fileCount 口径差（符号链接/子模块/跳过目录）——告警不置红，差值 -22"
+      }
+    },
+    "D4": {
+      "id": "D4",
+      "name": "evolution-trend",
+      "label": "年度演进趋势",
+      "domain": "D",
+      "direction": "none",
+      "value": 0.078066,
+      "commands": [
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" snapshot list --repo ruoyi-vue-pro"
+      ],
+      "evidence": {
+        "completeSnapshotCount": 2,
+        "previousSnapshot": {
+          "snapshotId": "2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
+          "objectCount": 52545,
+          "linkCount": 259063,
+          "completedAt": "2026-11-27T11:25:17.659Z"
+        },
+        "metricDeltas": {
+          "A3": {
+            "prev": 0.488372,
+            "curr": 0.488372,
+            "delta": 0.0
+          },
+          "A4": {
+            "prev": 0.511628,
+            "curr": 0.511628,
+            "delta": 0.0
+          },
+          "B1.backend": {
+            "prev": 0.156822,
+            "curr": 0.164205,
+            "delta": 0.007383
+          },
+          "B1.frontend": {
+            "prev": 0.0,
+            "curr": 0.0,
+            "delta": 0.0
+          },
+          "B2": {
+            "prev": 5.1254,
+            "curr": 5.2446,
+            "delta": 0.1192
+          },
+          "B3": {
+            "prev": 0.01789,
+            "curr": 0.024275,
+            "delta": 0.006385
+          },
+          "B4": {
+            "prev": 0.0,
+            "curr": 0.0,
+            "delta": 0.0
+          },
+          "C2": {
+            "prev": 3,
+            "curr": 3,
+            "delta": 0
+          },
+          "C3": {
+            "prev": 0.17449,
+            "curr": 0.196778,
+            "delta": 0.022288
+          },
+          "C4": {
+            "prev": 0.001637,
+            "curr": 0.002175,
+            "delta": 0.000538
+          },
+          "D3": {
+            "prev": 52545,
+            "curr": 56647,
+            "delta": 4102
+          }
+        },
+        "valueBasis": "objectCount 环比增速（prev→curr）"
       }
     }
   },
@@ -1243,7 +1335,7 @@
       "value": null,
       "reason": "无 ApiEndpoint 对象（分母为 0，按口径降级）",
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "evidence": {
         "apiEndpointCount": 0
@@ -1258,7 +1350,7 @@
       "value": null,
       "reason": "无 ApiEndpoint 对象（纯后端仓库——按口径置空）",
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "evidence": {
         "apiEndpointCount": 0
@@ -1285,12 +1377,12 @@
       "value": null,
       "reason": "策略框架命中依赖无可判定版本（全仓可判定版本 2 个均不匹配策略表）",
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Dependency --all --field id,name,version,scope --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Dependency --all --field id,name,version,scope --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "evidence": {
-        "total": 210,
-        "emptyVersion": 56,
-        "placeholder": 152,
+        "total": 205,
+        "emptyVersion": 54,
+        "placeholder": 149,
         "determinableAll": 2,
         "policyMatched": 22,
         "frameworks": [
@@ -1346,23 +1438,7 @@
       "value": null,
       "reason": "cohort 级指标（依赖 cohort 众数集合——单体层不产出）",
       "evidence": {
-        "dependencyCount": 210
-      }
-    },
-    "D4": {
-      "id": "D4",
-      "name": "evolution-trend",
-      "label": "年度演进趋势",
-      "domain": "D",
-      "direction": "none",
-      "value": null,
-      "reason": "单快照（首次导入——无时序）",
-      "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" snapshot list --repo ruoyi-vue-pro"
-      ],
-      "evidence": {
-        "completeSnapshotCount": 1,
-        "previousReportSnapshot": "2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "dependencyCount": 205
       }
     }
   },
@@ -1373,23 +1449,23 @@
       "label": "complexity 为 null 的方法占比",
       "domain": "dq",
       "direction": "none",
-      "value": 0.356219,
-      "numerator": 14517,
-      "denominator": 40753,
+      "value": 0.329656,
+      "numerator": 14672,
+      "denominator": 44507,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
       "calibers": {
         "allMethods": {
-          "value": 0.356219,
-          "numerator": 14517,
-          "denominator": 40753
+          "value": 0.329656,
+          "numerator": 14672,
+          "denominator": 44507
         },
         "sourceAnchored": {
-          "value": 0.001446,
-          "numerator": 38,
-          "denominator": 26274
+          "value": 0.001473,
+          "numerator": 44,
+          "denominator": 29879
         }
       }
     },
@@ -1399,13 +1475,13 @@
       "label": "version 为空串的依赖占比",
       "domain": "dq",
       "direction": "none",
-      "value": 0.266667,
-      "numerator": 56,
-      "denominator": 210,
+      "value": 0.263415,
+      "numerator": 54,
+      "denominator": 205,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Dependency --all --field id,name,version,scope --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Dependency --all --field id,name,version,scope --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ],
-      "placeholderVersionCount": 152
+      "placeholderVersionCount": 149
     },
     "dq.mapper-join-miss-ratio": {
       "id": "dq.mapper-join-miss-ratio",
@@ -1417,8 +1493,8 @@
       "numerator": 0,
       "denominator": 8,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Interface --all --field id --snapshot 2249ebcd-82d0-42dd-bfb0-c003533b6fc5"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Interface --all --field id --snapshot 129fe355-436f-4afe-a7fc-bce21b5e0b8c"
       ]
     },
     "dq.ext-call-ratio": {
@@ -1443,16 +1519,18 @@
     "exitCode": 0,
     "testExitCode": 0,
     "classFiles": {
-      "main": 1148,
-      "test": 177,
+      "main": 1149,
+      "test": 187,
       "other": 0
     },
     "httpRepositories": null,
+    "transientRetry": null,
+    "wrapperFallback": null,
     "attemptMode": null,
     "attemptReason": null,
     "crossCheck": {
-      "supplementedMethods": 14479,
-      "lineCountZeroMethods": 14479,
+      "supplementedMethods": 14628,
+      "lineCountZeroMethods": 14628,
       "lineCountZeroWithComplexity": 0
     }
   }
