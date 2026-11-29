@@ -129,10 +129,16 @@ builds:
     repo: dubbo
     tool: maven
     jdk: 8
+    # run #48：仓库自带 ./mvnw 在 runner 上引导失败（MavenWrapperMain 加载不到）——由 build-step.sh
+    # 的 wrapper 回退处理（改用 runner 自带 mvn 重试一次，记录 wrapperFallback=system-mvn）。
   - owner: apache
     repo: rocketmq
     tool: maven
     jdk: 8
+    # rocketmq-proto 的 .proto 来自 rocketmq-apis git 子模块；CI 的 --depth 1 克隆不带子模块，
+    # 生成步骤无文件可处理 → 下游 rocketmq-auth 编译 "package apache.rocketmq.v2 does not exist"
+    # （run #48）。编译前初始化子模块。
+    submodules: true
   - owner: alibaba
     repo: nacos
     tool: maven
@@ -148,6 +154,10 @@ builds:
     repo: shardingsphere
     tool: maven
     jdk: 21
+    # test/e2e 子树（22 个模块）彼此依赖 test-jar（tests 分类器）——要到 package 阶段才有，
+    # compileJava 阶段解析不到（run #48："Could not find artifact ...shardingsphere-test-e2e-fixture:jar:tests"）。
+    # 这些是端到端测试模块，不含主源码；用 -pl 排除整棵子树（其余 429 个 pom 照常编译）。
+    args: ["-pl", "!test/e2e,!test/e2e/agent,!test/e2e/agent/engine,!test/e2e/agent/fixture,!test/e2e/agent/fixture/jdbc-fixture,!test/e2e/agent/fixture/proxy-fixture,!test/e2e/agent/plugins,!test/e2e/agent/plugins/logging,!test/e2e/agent/plugins/logging/file,!test/e2e/agent/plugins/metrics,!test/e2e/agent/plugins/metrics/prometheus,!test/e2e/agent/plugins/tracing,!test/e2e/agent/plugins/tracing/jaeger,!test/e2e/driver,!test/e2e/env,!test/e2e/fixture,!test/e2e/mcp,!test/e2e/operation,!test/e2e/operation/pipeline,!test/e2e/operation/showprocesslist,!test/e2e/operation/transaction,!test/e2e/sql"]
 
   # ---- 批 5：B / C 层，Gradle 多模块（4）----
   # run #54（2026-11-29）：spring-framework 编译通过并切换；另三个仓的 Gradle 构建失败后回退源码模式——

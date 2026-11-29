@@ -20,7 +20,10 @@
 #             httpRepositories（Maven 明文 HTTP 仓库被拦后带覆盖配置重试过 =
 #             unblocked-on-retry；其余 null——见下方"明文 HTTP 仓库"注记）/
 #             transientRetry（编译因瞬时传输失败——429 限流 / 传输中断——退避后按原命令
-#             重试过 = retried-once；其余 null——见下方"瞬时传输失败"注记）
+#             重试过 = retried-once；其余 null——见下方"瞬时传输失败"注记）/
+#             wrapperFallback（仓库自带的 ./mvnw 没能把 Maven 启动起来——wrapper 引导失败，
+#             与项目代码无关——改用 runner 自带的 mvn 重试过 = system-mvn；其余 null——
+#             见下方"wrapper 引导失败"注记）
 # 约束：
 #   - 失败回退时清掉本次产生的全部编译输出（部分模块编过的 .class 不留——否则是
 #     介于两种模式之间的第三种口径）；成功时输出保留到 import 结束，由 scan-one 清理
@@ -49,6 +52,7 @@ LOG_TAIL_JSON="[]"
 LOG=""
 HTTP_REPOSITORIES=""
 TRANSIENT_RETRY=""
+WRAPPER_FALLBACK=""
 MVN_SETTINGS=""
 # 必须恒返回 0：EXIT 陷阱的返回值在部分 bash 版本里会覆盖脚本自己的 exit 状态
 cleanup() {
@@ -66,6 +70,7 @@ emit() {
     --arg javaHome "$JAVA_HOME_RES" --arg javaVersion "$JAVA_VER" --arg javapVersion "$JAVAP_VER" \
     --arg httpRepositories "$HTTP_REPOSITORIES" \
     --arg transientRetry "$TRANSIENT_RETRY" \
+    --arg wrapperFallback "$WRAPPER_FALLBACK" \
     --argjson command "$COMMAND_JSON" \
     --argjson exitCode "$EXIT_CODE" --argjson testExitCode "$TEST_EXIT_CODE" \
     --argjson classFiles "$CLASS_JSON" --argjson durationSec "$DUR_JSON" \
@@ -83,6 +88,7 @@ emit() {
       javapVersion: (if $javapVersion == "" then null else $javapVersion end),
       httpRepositories: (if $httpRepositories == "" then null else $httpRepositories end),
       transientRetry: (if $transientRetry == "" then null else $transientRetry end),
+      wrapperFallback: (if $wrapperFallback == "" then null else $wrapperFallback end),
       command: $command,
       exitCode: $exitCode,
       testExitCode: $testExitCode,
@@ -141,6 +147,13 @@ fi
 if ! printf '%s' "$ARGS_JSON" | jq -e 'type == "array" and all(.[]; type == "string")' >/dev/null 2>&1; then
   REASON="invalid-config"; emit; exit 0
 fi
+# submodules（可选布尔，缺省 false）：源码/生成输入来自 git 子模块的仓需要先初始化——CI 的
+# --depth 1 克隆不带子模块（2026-11-28 run #48 apache/rocketmq：rocketmq-proto 的 .proto 在
+# rocketmq-apis 子模块里，没有它生成步骤无文件可处理，下游 rocketmq-auth 编译失败）
+SUBMODULES=$(printf '%s' "$BUILD_JSON" | jq -r '.submodules // false')
+if [ "$SUBMODULES" != "true" ] && [ "$SUBMODULES" != "false" ]; then
+  REASON="invalid-config"; emit; exit 0
+fi
 if ! [ -d "$REPO_DIR/$ROOT" ]; then
   REASON="invalid-config"; emit; exit 0
 fi
@@ -150,6 +163,15 @@ while IFS= read -r a; do [ -n "$a" ] && ARGS+=("$a"); done < <(printf '%s' "$ARG
 
 # 清掉工作树里既有的构建输出（缓存桶里可能残留——不得混入本次结论）
 clean_outputs
+
+# ---- 子模块初始化（submodules: true 的仓）----
+# 先按 --depth 1 试（浅克隆的父仓 + 浅子模块）；服务端不允许按提交号取浅历史时退回完整拉取。
+if [ "$SUBMODULES" = "true" ]; then
+  if ! git -C "$REPO_DIR/$ROOT" submodule update --init --recursive --depth 1; then
+    echo "build-step: 子模块 --depth 1 初始化失败——退回完整拉取" >&2
+    git -C "$REPO_DIR/$ROOT" submodule update --init --recursive
+  fi
+fi
 
 # ---- JDK 定位（候选逐个核对主版本——javap 版本低于 class 文件版本时分析器静默回退，
 #      所以"找到了一个 JDK"不够，必须是指定的那一个）----
@@ -248,6 +270,15 @@ transient_marker() { # 命中的第一条措辞（写进 job 日志——重试�
       -e 'Connection reset' -e 'Read timed out' -e "Could not GET '" -e "Could not HEAD '" "$LOG" || true; } | head -1
 }
 
+# ---- wrapper 引导失败（2026-11-28 run #48 apache/dubbo）----
+# 仓库自带的 ./mvnw 要先把 Maven 发行版 / wrapper jar 拉下来才能启动 Maven；这一步失败时
+# 输出的是 "Could not find or load main class org.apache.maven.wrapper.MavenWrapperMain"，
+# Maven 根本没有启动——与项目代码无关，重试同一个 ./mvnw 也不会变。runner 自带 mvn，
+# 遇到这种失败改用它重试一次，并在记录里标注 wrapperFallback=system-mvn。
+wrapper_bootstrap_failed() { # mvnw 已被选用，且日志里只有 wrapper 自身的启动失败
+  [ "$MVN" = "./mvnw" ] && grep -q -e 'org.apache.maven.wrapper.MavenWrapperMain' "$LOG"
+}
+
 # ---- 编译（主源码成功即 bytecode；测试源码编译尽力而为，失败只记录）----
 to_json_array() { jq -Rn '[inputs]'; }
 LOG=$(mktemp)
@@ -289,6 +320,19 @@ if [ "$MAIN_RC" != 0 ] && [ "$TOOL" = "maven" ] && blocked_by_http_mirror; then
   echo "build-step: Maven 拦截了 pom 声明的明文 HTTP 仓库——带 blocker 覆盖配置重试一次（记录 httpRepositories=unblocked-on-retry）"
   # 选项位置无所谓：mvn [--settings <file>] <原参数…> <goal>
   MCMD=("${MCMD[0]}" --settings "$MVN_SETTINGS" "${MCMD[@]:1}")
+  TCMD=("${MCMD[@]:0:${#MCMD[@]}-1}" test-compile)
+  COMMAND_JSON=$(jq -cn --argjson m "$(printf '%s\n' "${MCMD[@]}" | to_json_array)" \
+    --argjson t "$(printf '%s\n' "${TCMD[@]}" | to_json_array)" '[$m, $t]')
+  set +e
+  ( cd "$REPO_DIR/$ROOT" && run_limited "$BUILD_TIMEOUT_SEC" "${MCMD[@]}" ) > "$LOG" 2>&1
+  MAIN_RC=$?
+  set -e
+fi
+# wrapper 引导失败：改用 runner 自带的 mvn 重试一次（命令其余部分不变）
+if [ "$MAIN_RC" != 0 ] && [ "$TOOL" = "maven" ] && wrapper_bootstrap_failed; then
+  WRAPPER_FALLBACK="system-mvn"
+  echo "build-step: ./mvnw 引导失败（wrapper 未能启动 Maven）——改用 runner 自带的 mvn 重试一次（记录 wrapperFallback=system-mvn）"
+  MCMD=(mvn "${MCMD[@]:1}")
   TCMD=("${MCMD[@]:0:${#MCMD[@]}-1}" test-compile)
   COMMAND_JSON=$(jq -cn --argjson m "$(printf '%s\n' "${MCMD[@]}" | to_json_array)" \
     --argjson t "$(printf '%s\n' "${TCMD[@]}" | to_json_array)" '[$m, $t]')

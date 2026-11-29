@@ -557,6 +557,8 @@ def build_cells(r, en):
         reason += " (HTTP repositories unblocked on retry)" if en else "（重试时放开了明文 HTTP 仓库）"
     if rec.get("transientRetry") == "retried-once":
         reason += " (retried once after a transient download failure)" if en else "（下载瞬时失败后重试一次）"
+    if rec.get("wrapperFallback") == "system-mvn":
+        reason += " (repo mvnw could not start Maven; retried with the runner's mvn)" if en else "（仓库 mvnw 未能启动 Maven，改用 runner 自带 mvn 重试）"
     return [f"[{r['name']}](https://github.com/{r['name']})", rec.get("tool") or "-", str(rec.get("jdk") or "-"), mode,
             latest, f"{n(cf.get('main'))} / {n(cf.get('test'))}",
             n((rb.get("crossCheck") or {}).get("supplementedMethods")), reason]

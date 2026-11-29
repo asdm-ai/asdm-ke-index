@@ -27,10 +27,11 @@ printf '%s' "$BUILDS" | jq -e '
     and (.tool == "maven" or .tool == "gradle")
     and (.jdk | type == "number")
     and ((has("root") | not) or (.root | type == "string"))
-    and ((has("args") | not) or (.args | type == "array" and all(.[]; type == "string"))))' >/dev/null \
+    and ((has("args") | not) or (.args | type == "array" and all(.[]; type == "string")))
+    and ((has("submodules") | not) or (.submodules | type == "boolean")))' >/dev/null \
   || { echo "FAIL: build.yaml 配置不合法（tool 须为 maven|gradle，jdk 须为数字，args 须为字符串数组）" >&2; exit 1; }
 
-BUILD_MAP=$(printf '%s' "$BUILDS" | jq -c '[(.builds // [])[] | {key: (.owner + "/" + .repo), value: {tool, jdk, root: (.root // "."), args: (.args // [])}}] | from_entries')
+BUILD_MAP=$(printf '%s' "$BUILDS" | jq -c '[(.builds // [])[] | {key: (.owner + "/" + .repo), value: {tool, jdk, root: (.root // "."), args: (.args // []), submodules: (.submodules // false)}}] | from_entries')
 
 # build.yaml 的每个条目必须对应清单内未被 skip 的仓
 MISSING=$(jq -r --argjson b "$BUILD_MAP" '
