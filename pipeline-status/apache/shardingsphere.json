@@ -2,9 +2,9 @@
   "schemaVersion": "pipeline-status-v1",
   "owner": "apache",
   "repo": "shardingsphere",
-  "sourceHead": "970e21dfb72863dbbdee78e3e5cb1a2746909c02",
-  "snapshotId": "3d28309b-c0f3-4ce3-b043-c27c77f9aa86",
-  "objectCount": 56184,
+  "sourceHead": "d25013e5a2fa958dec07f818f36cb3245d5b921a",
+  "snapshotId": "1df702c2-9cbe-460d-a2cb-e074fab208dc",
+  "objectCount": 167804,
   "importStatus": "completed",
   "steps": {
     "scan": "ok",
@@ -14,19 +14,19 @@
   },
   "consistencyResult": "pass",
   "build": {
-    "mode": "source",
-    "fallback": true,
-    "reason": "compile-failed",
+    "mode": "bytecode",
+    "fallback": false,
+    "reason": "compiled",
     "tool": "maven",
     "jdk": 21,
     "javaVersion": "21.0.13.1",
     "javapVersion": "21.0.13.1",
-    "exitCode": 1,
-    "testExitCode": null,
+    "exitCode": 0,
+    "testExitCode": 0,
     "classFiles": {
-      "main": 0,
-      "test": 0,
-      "other": 0
+      "main": 13046,
+      "test": 3090,
+      "other": 1476
     },
     "httpRepositories": null,
     "transientRetry": null
