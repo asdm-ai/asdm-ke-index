@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "build-v1",
+  "configured": true,
+  "mode": "bytecode",
+  "fallback": false,
+  "reason": "compiled",
+  "tool": "gradle",
+  "jdk": 17,
+  "root": ".",
+  "javaHome": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64",
+  "javaVersion": "17.0.21.1",
+  "javapVersion": "17.0.21.1",
+  "httpRepositories": null,
+  "transientRetry": null,
+  "command": [
+    [
+      "./gradlew",
+      "--no-daemon",
+      "-q",
+      "--console=plain",
+      "compileJava"
+    ],
+    [
+      "./gradlew",
+      "--no-daemon",
+      "-q",
+      "--console=plain",
+      "compileTestJava"
+    ]
+  ],
+  "exitCode": 0,
+  "testExitCode": 0,
+  "classFiles": {
+    "main": 7798,
+    "test": 12426,
+    "other": 2577
+  },
+  "durationSec": {
+    "compile": 264,
+    "testCompile": 184
+  },
+  "logTail": [
+    "org/springframework/oxm/jaxb/test/FlightType.java",
+    "org/springframework/oxm/jaxb/test/Flights.java",
+    "org/springframework/oxm/jaxb/test/ObjectFactory.java",
+    "org/springframework/oxm/jaxb/test/package-info.java"
+  ]
+}
