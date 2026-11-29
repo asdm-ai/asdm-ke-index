@@ -2,8 +2,8 @@
   "schemaVersion": "pipeline-status-v1",
   "owner": "spring-projects",
   "repo": "spring-boot",
-  "sourceHead": "f580d002b4cc7ea1b5f241e88b1e524ba42815f2",
-  "snapshotId": "4b21f1bf-be0d-426d-80ba-72931a699838",
+  "sourceHead": "bdad4a35b852f68eaf402ddc471beb19c448245f",
+  "snapshotId": "3dd6e91e-69f4-4030-b39b-162d02d35b18",
   "objectCount": 65047,
   "importStatus": "completed",
   "steps": {
@@ -13,5 +13,23 @@
     "consistency": "ok"
   },
   "consistencyResult": "pass",
+  "build": {
+    "mode": "source",
+    "fallback": true,
+    "reason": "compile-failed",
+    "tool": "gradle",
+    "jdk": 17,
+    "javaVersion": "17.0.21.1",
+    "javapVersion": "17.0.21.1",
+    "exitCode": 1,
+    "testExitCode": null,
+    "classFiles": {
+      "main": 0,
+      "test": 0,
+      "other": 0
+    },
+    "httpRepositories": null,
+    "transientRetry": null
+  },
   "overall": "pass"
 }
