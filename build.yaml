@@ -129,8 +129,11 @@ builds:
     repo: dubbo
     tool: maven
     jdk: 8
-    # run #48：仓库自带 ./mvnw 在 runner 上引导失败（MavenWrapperMain 加载不到）——由 build-step.sh
-    # 的 wrapper 回退处理（改用 runner 自带 mvn 重试一次，记录 wrapperFallback=system-mvn）。
+    # run #48：仓库自带 ./mvnw 在 runner 上引导失败（MavenWrapperMain 加载不到，环境性）——build-step.sh
+    # 现有 wrapper 回退兜底。run #56：Maven 正常启动后倒在另一处——dubbo 的核心模块在 generate-sources
+    # 使用本仓自己的 dubbo-maven-plugin，其描述文件在插件模块的 process-classes 阶段才生成，只跑
+    # compile 时加载不到（"No plugin descriptor found"）。反应堆跑到 process-classes 即可。
+    mavenPhase: process-classes
   - owner: apache
     repo: rocketmq
     tool: maven

@@ -21,6 +21,8 @@
 #             unblocked-on-retry；其余 null——见下方"明文 HTTP 仓库"注记）/
 #             transientRetry（编译因瞬时传输失败——429 限流 / 传输中断——退避后按原命令
 #             重试过 = retried-once；其余 null——见下方"瞬时传输失败"注记）/
+#             （条目可选字段：submodules——编译前初始化 git 子模块；mavenPhase——Maven 阶段，
+#             缺省 compile，可为 process-classes）/
 #             wrapperFallback（仓库自带的 ./mvnw 没能把 Maven 启动起来——wrapper 引导失败，
 #             与项目代码无关——改用 runner 自带的 mvn 重试过 = system-mvn；其余 null——
 #             见下方"wrapper 引导失败"注记）
@@ -154,6 +156,12 @@ SUBMODULES=$(printf '%s' "$BUILD_JSON" | jq -r '.submodules // false')
 if [ "$SUBMODULES" != "true" ] && [ "$SUBMODULES" != "false" ]; then
   REASON="invalid-config"; emit; exit 0
 fi
+# mavenPhase（可选，缺省 compile）：Maven 反应堆跑到的阶段。process-classes 用于"构建过程要用到
+# 本仓自己产出的 Maven 插件"的仓——插件描述文件在插件模块的 process-classes 阶段生成，只跑 compile
+# 时后续模块加载不到（2026-11-29 run #56 apache/dubbo：dubbo-maven-plugin "No plugin descriptor"）。
+# 反应堆按依赖排序，插件模块先于使用方执行，所以整仓跑到 process-classes 即可。
+MAVEN_PHASE=$(printf '%s' "$BUILD_JSON" | jq -r '.mavenPhase // "compile"')
+case "$MAVEN_PHASE" in compile|process-classes) ;; *) REASON="invalid-config"; emit; exit 0 ;; esac
 if ! [ -d "$REPO_DIR/$ROOT" ]; then
   REASON="invalid-config"; emit; exit 0
 fi
@@ -296,7 +304,7 @@ if [ "$TOOL" = "maven" ]; then
     if ! printf '%s' "$wv" | awk -F. '{exit !($1 > 3 || ($1 == 3 && $2 >= 6))}'; then NTP=0; fi
   fi
   MCMD=("$MVN" -B); [ "$NTP" = 1 ] && MCMD+=(-ntp)
-  MCMD+=(-DskipTests ${ARGS[@]+"${ARGS[@]}"} compile)
+  MCMD+=(-DskipTests ${ARGS[@]+"${ARGS[@]}"} "$MAVEN_PHASE")
   TCMD=("${MCMD[@]:0:${#MCMD[@]}-1}" test-compile)
 else
   if [ ! -x "$REPO_DIR/$ROOT/gradlew" ]; then
