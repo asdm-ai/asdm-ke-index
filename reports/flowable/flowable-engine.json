@@ -9,9 +9,9 @@
     "status": "complete",
     "sourceVersion": "18735ec8a720886aa6b3ff0e576bf1fd5e6ad24d",
     "sourceHead": "18735ec8a720886aa6b3ff0e576bf1fd5e6ad24d",
-    "objectCount": 76265,
-    "linkCount": 215260,
-    "completedAt": "2026-11-26T23:30:53.485Z"
+    "objectCount": 77167,
+    "linkCount": 312030,
+    "completedAt": "2026-11-29T09:41:09.668Z"
   },
   "cliVersion": "0.3.10",
   "metrics": {
@@ -746,9 +746,9 @@
       "label": "巨型类占比",
       "domain": "B",
       "direction": "lower-better",
-      "value": 0.037236,
+      "value": 0.03641,
       "numerator": 284,
-      "denominator": 7627,
+      "denominator": 7800,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Class --all --field id,lineCount --snapshot 19d2bc30-1c94-483a-a516-875a433fc790",
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot 19d2bc30-1c94-483a-a516-875a433fc790",
@@ -837,9 +837,9 @@
       "label": "测试方法占比",
       "domain": "C",
       "direction": "higher-better",
-      "value": 0.1335,
+      "value": 0.132038,
       "numerator": 8787,
-      "denominator": 65820,
+      "denominator": 66549,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 19d2bc30-1c94-483a-a516-875a433fc790",
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 19d2bc30-1c94-483a-a516-875a433fc790",
@@ -848,6 +848,26 @@
       "testTypes": {
         "UnitTest": 8787
       },
+      "calibers": {
+        "allMethods": {
+          "value": 0.132038,
+          "numerator": 8787,
+          "denominator": 66549
+        },
+        "sourceAnchored": {
+          "value": 0.15781,
+          "numerator": 8787,
+          "denominator": 55681
+        }
+      },
+      "methodComposition": {
+        "all": 66549,
+        "sourceAnchored": 55681,
+        "noSourceBody": 10868,
+        "tests": 8787,
+        "testsNotAnchored": 0
+      },
+      "scanMode": "bytecode",
       "crossCheck": {
         "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 19d2bc30-1c94-483a-a516-875a433fc790",
         "serverCount": 8787,
@@ -871,7 +891,7 @@
       ],
       "threshold": "lineCount > 80",
       "excludedFromDenominator": {
-        "lineCountIsZero": 10139,
+        "lineCountIsZero": 10868,
         "lineCountIsNull": 0
       },
       "top": [
@@ -908,7 +928,7 @@
       "label": "规模画像",
       "domain": "D",
       "direction": "none",
-      "value": 76265,
+      "value": 77167,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" snapshot list --repo flowable-engine",
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Repository --snapshot 19d2bc30-1c94-483a-a516-875a433fc790",
@@ -929,9 +949,9 @@
       "typeCounts": {
         "Repository": 1,
         "Package": 1093,
-        "Class": 7627,
+        "Class": 7800,
         "Interface": 1215,
-        "Method": 65820,
+        "Method": 66549,
         "Dependency": 277,
         "Table": 80,
         "Mapper": 2,
@@ -942,7 +962,7 @@
         "Route": 0,
         "ApiEndpoint": 0
       },
-      "linkCount": 215260,
+      "linkCount": 312030,
       "scale": {
         "collectedBy": "scan",
         "sourceHead": "18735ec8a720886aa6b3ff0e576bf1fd5e6ad24d",
@@ -998,79 +1018,6 @@
         ],
         "serverFileCount": 16202,
         "fileCountMatch": true
-      }
-    },
-    "D4": {
-      "id": "D4",
-      "name": "evolution-trend",
-      "label": "年度演进趋势",
-      "domain": "D",
-      "direction": "none",
-      "value": 0.0,
-      "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" snapshot list --repo flowable-engine"
-      ],
-      "evidence": {
-        "completeSnapshotCount": 2,
-        "previousSnapshot": {
-          "snapshotId": "6e898ac7-1e99-4053-9cf5-362650b3fece",
-          "objectCount": 76265,
-          "linkCount": 215262,
-          "completedAt": "2026-11-26T16:02:53.555Z"
-        },
-        "metricDeltas": {
-          "A3": {
-            "prev": 1.0,
-            "curr": 1.0,
-            "delta": 0.0
-          },
-          "A4": {
-            "prev": 0.0,
-            "curr": 0.0,
-            "delta": 0.0
-          },
-          "B1.backend": {
-            "prev": 0.387923,
-            "curr": 0.387923,
-            "delta": 0.0
-          },
-          "B1.frontend": {
-            "prev": 0.0,
-            "curr": 0.0,
-            "delta": 0.0
-          },
-          "B2": {
-            "prev": 9.0915,
-            "curr": 9.0915,
-            "delta": 0.0
-          },
-          "B3": {
-            "prev": 0.037236,
-            "curr": 0.037236,
-            "delta": 0.0
-          },
-          "C2": {
-            "prev": 3,
-            "curr": 3,
-            "delta": 0
-          },
-          "C3": {
-            "prev": 0.1335,
-            "curr": 0.1335,
-            "delta": 0.0
-          },
-          "C4": {
-            "prev": 0.014888,
-            "curr": 0.014888,
-            "delta": 0.0
-          },
-          "D3": {
-            "prev": 76265,
-            "curr": 76265,
-            "delta": 0
-          }
-        },
-        "valueBasis": "objectCount 环比增速（prev→curr）"
       }
     }
   },
@@ -1204,6 +1151,22 @@
       "evidence": {
         "dependencyCount": 277
       }
+    },
+    "D4": {
+      "id": "D4",
+      "name": "evolution-trend",
+      "label": "年度演进趋势",
+      "domain": "D",
+      "direction": "none",
+      "value": null,
+      "reason": "无历史 report 或为同快照重算（时序分母为 0）",
+      "commands": [
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" snapshot list --repo flowable-engine"
+      ],
+      "evidence": {
+        "completeSnapshotCount": 2,
+        "previousReportSnapshot": "19d2bc30-1c94-483a-a516-875a433fc790"
+      }
     }
   },
   "dataQuality": {
@@ -1213,13 +1176,25 @@
       "label": "complexity 为 null 的方法占比",
       "domain": "dq",
       "direction": "none",
-      "value": 0.158265,
-      "numerator": 10417,
-      "denominator": 65820,
+      "value": 0.167486,
+      "numerator": 11146,
+      "denominator": 66549,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 19d2bc30-1c94-483a-a516-875a433fc790",
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 19d2bc30-1c94-483a-a516-875a433fc790"
-      ]
+      ],
+      "calibers": {
+        "allMethods": {
+          "value": 0.167486,
+          "numerator": 11146,
+          "denominator": 66549
+        },
+        "sourceAnchored": {
+          "value": 0.004993,
+          "numerator": 278,
+          "denominator": 55681
+        }
+      }
     },
     "dq.missing-version-ratio": {
       "id": "dq.missing-version-ratio",
@@ -1257,6 +1232,33 @@
       "direction": "none",
       "value": null,
       "reason": "不可观测（ext: 虚拟边在导入物化时已过滤——查询面天然免疫）"
+    }
+  },
+  "build": {
+    "mode": "bytecode",
+    "fallback": false,
+    "reason": "compiled",
+    "configured": true,
+    "tool": "maven",
+    "jdk": 17,
+    "javaVersion": "17.0.21.1",
+    "javapVersion": "17.0.21.1",
+    "exitCode": 0,
+    "testExitCode": 0,
+    "classFiles": {
+      "main": 4321,
+      "test": 1905,
+      "other": 0
+    },
+    "httpRepositories": null,
+    "transientRetry": null,
+    "wrapperFallback": null,
+    "attemptMode": null,
+    "attemptReason": null,
+    "crossCheck": {
+      "supplementedMethods": 10868,
+      "lineCountZeroMethods": 10868,
+      "lineCountZeroWithComplexity": 0
     }
   }
 }
