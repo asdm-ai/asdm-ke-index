@@ -2,9 +2,9 @@
   "schemaVersion": "pipeline-status-v1",
   "owner": "hibernate",
   "repo": "hibernate-orm",
-  "sourceHead": "b292c21360853dd41c7c02e781c6cc8d07e31ea6",
-  "snapshotId": "6de9f800-9df6-4ebc-ab64-326062de5474",
-  "objectCount": 181041,
+  "sourceHead": "d7237f5f0c5f5757b409712accc3f78d8a93b145",
+  "snapshotId": "7070925b-91dc-4cad-b564-223002bbcb5c",
+  "objectCount": 181350,
   "importStatus": "completed",
   "steps": {
     "scan": "ok",
@@ -13,5 +13,23 @@
     "consistency": "ok"
   },
   "consistencyResult": "pass",
+  "build": {
+    "mode": "source",
+    "fallback": true,
+    "reason": "compile-failed",
+    "tool": "gradle",
+    "jdk": 17,
+    "javaVersion": "17.0.21.1",
+    "javapVersion": "17.0.21.1",
+    "exitCode": 1,
+    "testExitCode": null,
+    "classFiles": {
+      "main": 0,
+      "test": 0,
+      "other": 0
+    },
+    "httpRepositories": null,
+    "transientRetry": null
+  },
   "overall": "pass"
 }

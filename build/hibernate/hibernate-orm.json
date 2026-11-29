@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "build-v1",
+  "configured": true,
+  "mode": "source",
+  "fallback": true,
+  "reason": "compile-failed",
+  "tool": "gradle",
+  "jdk": 17,
+  "root": ".",
+  "javaHome": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64",
+  "javaVersion": "17.0.21.1",
+  "javapVersion": "17.0.21.1",
+  "httpRepositories": null,
+  "transientRetry": null,
+  "command": [
+    [
+      "./gradlew",
+      "--no-daemon",
+      "-q",
+      "--console=plain",
+      "compileJava"
+    ],
+    [
+      "./gradlew",
+      "--no-daemon",
+      "-q",
+      "--console=plain",
+      "compileTestJava"
+    ]
+  ],
+  "exitCode": 1,
+  "testExitCode": null,
+  "classFiles": {
+    "main": 0,
+    "test": 0,
+    "other": 0
+  },
+  "durationSec": {
+    "compile": 42,
+    "testCompile": 0
+  },
+  "logTail": [
+    "Note: Some input files use or override a deprecated API.",
+    "Note: Recompile with -Xlint:deprecation for details.",
+    "",
+    "FAILURE: Build failed with an exception.",
+    "",
+    "* Where:",
+    "Settings file '/home/runner/work/_temp/clone-buckets/hibernate-orm/settings.gradle' line: 17",
+    "",
+    "* What went wrong:",
+    "An exception occurred applying plugin request [id: 'org.hibernate.orm.build.jdks-settings']",
+    "> Failed to apply plugin 'org.hibernate.orm.build.jdks-settings'.",
+    "   > This build requires at least JDK 25, but you are using JDK 17",
+    "",
+    "* Try:",
+    "> Run with --stacktrace option to get the stack trace.",
+    "> Run with --info or --debug option to get more log output.",
+    "> Run with --scan to get full insights from a Build Scan (powered by Develocity).",
+    "> Get more help at https://help.gradle.org.",
+    "",
+    "BUILD FAILED in 40s"
+  ]
+}
