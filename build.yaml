@@ -196,7 +196,7 @@ builds:
     # run #58：构建用到本仓自己的 theme-verifier-maven-plugin，其描述文件在插件模块的 process-classes
     # 阶段才生成，只跑 compile 加载不到（"No plugin descriptor found"）——与 dubbo 同一形态。
     mavenPhase: process-classes
-'    # run #59：跑到 process-classes 后倒在分发打包模块 keycloak-quarkus-dist（依赖 zip 构件，要到 package
+    # run #59：跑到 process-classes 后倒在分发打包模块 keycloak-quarkus-dist（依赖 zip 构件，要到 package
     # 阶段才有）。排除默认反应堆里不含主源码、且不被主源码模块依赖的模块：分发打包 / 各级测试 / 测试框架 /
     # 文档 / 纯依赖聚合——共 75 个，其余 78 个模块照常编译。
     # 注意 themes 与 js/** 不能排除：keycloak-quarkus-server 依赖 keycloak-themes / admin-ui / account-ui
