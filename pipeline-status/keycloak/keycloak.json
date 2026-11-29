@@ -2,9 +2,9 @@
   "schemaVersion": "pipeline-status-v1",
   "owner": "keycloak",
   "repo": "keycloak",
-  "sourceHead": "0c51945b8ca0c995750e40451b173c49ee2e7377",
-  "snapshotId": "86acc252-5c5f-451b-8175-015d1a752c09",
-  "objectCount": 92169,
+  "sourceHead": "94ec569eb1fb59aa79f5a2dbd5d55621c9436717",
+  "snapshotId": "9513ea89-3e54-494d-8b11-65ec526cc6b1",
+  "objectCount": 92272,
   "importStatus": "completed",
   "steps": {
     "scan": "ok",
@@ -13,5 +13,23 @@
     "consistency": "ok"
   },
   "consistencyResult": "pass",
+  "build": {
+    "mode": "source",
+    "fallback": true,
+    "reason": "compile-failed",
+    "tool": "maven",
+    "jdk": 21,
+    "javaVersion": "21.0.13.1",
+    "javapVersion": "21.0.13.1",
+    "exitCode": 1,
+    "testExitCode": null,
+    "classFiles": {
+      "main": 0,
+      "test": 0,
+      "other": 0
+    },
+    "httpRepositories": null,
+    "transientRetry": null
+  },
   "overall": "pass"
 }
