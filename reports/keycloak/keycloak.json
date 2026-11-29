@@ -9,9 +9,9 @@
     "status": "complete",
     "sourceVersion": "94ec569eb1fb59aa79f5a2dbd5d55621c9436717",
     "sourceHead": "94ec569eb1fb59aa79f5a2dbd5d55621c9436717",
-    "objectCount": 92272,
-    "linkCount": 501064,
-    "completedAt": "2026-11-29T11:44:48.058Z"
+    "objectCount": 98268,
+    "linkCount": 1007218,
+    "completedAt": "2026-11-29T12:20:40.308Z"
   },
   "cliVersion": "0.3.10",
   "metrics": {
@@ -794,9 +794,9 @@
       "label": "循环依赖密度（前端）",
       "domain": "B",
       "direction": "lower-better",
-      "value": 0.192825,
+      "value": 0.157625,
       "numerator": 215,
-      "denominator": 1115,
+      "denominator": 1364,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Module --all --field id,importedModuleIds --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1",
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Module --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1"
@@ -809,9 +809,9 @@
       "label": "巨型类占比",
       "domain": "B",
       "direction": "lower-better",
-      "value": 0.035677,
+      "value": 0.032854,
       "numerator": 338,
-      "denominator": 9474,
+      "denominator": 10288,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Class --all --field id,lineCount --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1",
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1",
@@ -915,9 +915,9 @@
       "label": "测试方法占比",
       "domain": "C",
       "direction": "higher-better",
-      "value": 0.159259,
+      "value": 0.149753,
       "numerator": 12255,
-      "denominator": 76950,
+      "denominator": 81835,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1",
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1",
@@ -929,9 +929,9 @@
       },
       "calibers": {
         "allMethods": {
-          "value": 0.159259,
+          "value": 0.149753,
           "numerator": 12255,
-          "denominator": 76950
+          "denominator": 81835
         },
         "sourceAnchored": {
           "value": 0.171169,
@@ -940,13 +940,13 @@
         }
       },
       "methodComposition": {
-        "all": 76950,
+        "all": 81835,
         "sourceAnchored": 71596,
-        "noSourceBody": 5354,
+        "noSourceBody": 10239,
         "tests": 12255,
         "testsNotAnchored": 0
       },
-      "scanMode": "source",
+      "scanMode": "bytecode",
       "crossCheck": {
         "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1",
         "serverCount": 12255,
@@ -970,7 +970,7 @@
       ],
       "threshold": "lineCount > 80",
       "excludedFromDenominator": {
-        "lineCountIsZero": 5354,
+        "lineCountIsZero": 10239,
         "lineCountIsNull": 0
       },
       "top": [
@@ -1007,7 +1007,7 @@
       "label": "规模画像",
       "domain": "D",
       "direction": "none",
-      "value": 92272,
+      "value": 98268,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" snapshot list --repo keycloak",
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Repository --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1",
@@ -1028,20 +1028,20 @@
       "typeCounts": {
         "Repository": 1,
         "Package": 1014,
-        "Class": 9474,
+        "Class": 10288,
         "Interface": 1128,
-        "Method": 76950,
+        "Method": 81835,
         "Dependency": 436,
         "Table": 0,
         "Mapper": 0,
-        "Module": 1115,
+        "Module": 1364,
         "Component": 131,
-        "Function": 2021,
+        "Function": 2069,
         "Store": 0,
         "Route": 0,
         "ApiEndpoint": 2
       },
-      "linkCount": 501064,
+      "linkCount": 1007218,
       "scale": {
         "collectedBy": "scan",
         "sourceHead": "94ec569eb1fb59aa79f5a2dbd5d55621c9436717",
@@ -1101,8 +1101,9 @@
           "python3 scripts/repo-scale.py --repo <clone> --out <file>  # scan-one.sh clone 后 / scale-backfill.py 检出 snapshot.sourceHead 后执行",
           "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Repository --all --field id,fileCount --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1"
         ],
-        "serverFileCount": 13545,
-        "fileCountMatch": true
+        "serverFileCount": 13945,
+        "fileCountMatch": false,
+        "fileCountMatchNote": "CI 侧与分析器 Repository.fileCount 口径差（符号链接/子模块/跳过目录）——告警不置红，差值 -400"
       }
     }
   },
@@ -1241,18 +1242,18 @@
       "label": "complexity 为 null 的方法占比",
       "domain": "dq",
       "direction": "none",
-      "value": 0.074022,
-      "numerator": 5696,
-      "denominator": 76950,
+      "value": 0.129297,
+      "numerator": 10581,
+      "denominator": 81835,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1",
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 9513ea89-3e54-494d-8b11-65ec526cc6b1"
       ],
       "calibers": {
         "allMethods": {
-          "value": 0.074022,
-          "numerator": 5696,
-          "denominator": 76950
+          "value": 0.129297,
+          "numerator": 10581,
+          "denominator": 81835
         },
         "sourceAnchored": {
           "value": 0.004777,
@@ -1286,19 +1287,19 @@
     }
   },
   "build": {
-    "mode": "source",
-    "fallback": true,
-    "reason": "compile-failed",
+    "mode": "bytecode",
+    "fallback": false,
+    "reason": "compiled",
     "configured": true,
     "tool": "maven",
     "jdk": 21,
     "javaVersion": "21.0.13.1",
     "javapVersion": "21.0.13.1",
-    "exitCode": 1,
-    "testExitCode": null,
+    "exitCode": 0,
+    "testExitCode": 0,
     "classFiles": {
-      "main": 0,
-      "test": 0,
+      "main": 7044,
+      "test": 692,
       "other": 0
     },
     "httpRepositories": null,
@@ -1307,8 +1308,8 @@
     "attemptMode": null,
     "attemptReason": null,
     "crossCheck": {
-      "supplementedMethods": 5354,
-      "lineCountZeroMethods": 5354,
+      "supplementedMethods": 10239,
+      "lineCountZeroMethods": 10239,
       "lineCountZeroWithComplexity": 0
     }
   }
