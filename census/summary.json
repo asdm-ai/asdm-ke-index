@@ -1,6 +1,6 @@
 {
   "schemaVersion": "draft-v1",
-  "implementation": "ke-index census.py (5.1.4: L2 aggregation + D2 cohort + per-repo pipeline validation roll-up + repo scale)",
+  "implementation": "ke-index census.py (5.1.4: L2 aggregation + D2 cohort + per-repo pipeline validation roll-up + repo scale + scan mode + C3 calibers)",
   "status": "published",
   "samples": 41,
   "gate": {
@@ -14,9 +14,9 @@
       "owner": "Activiti",
       "repo": "Activiti",
       "sourceId": "Activiti",
-      "snapshotId": "385b3aa1-0ab0-4f19-bddd-4fd28e12c14b",
-      "objectCount": 24203,
-      "linkCount": 85736,
+      "snapshotId": "a714c327-1b6c-4171-86ac-b4bc7d84c91f",
+      "objectCount": 24784,
+      "linkCount": 118845,
       "schemaVersion": "draft-v1",
       "fileCount": 5387,
       "javaFiles": 3095,
@@ -33,6 +33,9 @@
         "xml": 75649,
         "yaml": 3539
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -40,8 +43,8 @@
       "repo": "BroadleafCommerce",
       "sourceId": "BroadleafCommerce",
       "snapshotId": "42c6eff8-d202-464b-946a-7606e2ab7aeb",
-      "objectCount": 25682,
-      "linkCount": 108282,
+      "objectCount": 27373,
+      "linkCount": 162131,
       "schemaVersion": "draft-v1",
       "fileCount": 3866,
       "javaFiles": 2983,
@@ -61,43 +64,49 @@
         "template": 61,
         "xml": 14846
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "YunaiV",
       "repo": "ruoyi-vue-pro",
       "sourceId": "ruoyi-vue-pro",
-      "snapshotId": "2249ebcd-82d0-42dd-bfb0-c003533b6fc5",
-      "objectCount": 46623,
-      "linkCount": 230904,
+      "snapshotId": "129fe355-436f-4afe-a7fc-bce21b5e0b8c",
+      "objectCount": 56647,
+      "linkCount": 282802,
       "schemaVersion": "draft-v1",
-      "fileCount": 9710,
-      "javaFiles": 8161,
-      "lineCount": 1024622,
-      "javaLines": 798916,
+      "fileCount": 9875,
+      "javaFiles": 8330,
+      "lineCount": 1108839,
+      "javaLines": 881751,
       "linesByLanguage": {
-        "java": 798916,
-        "json": 4540,
-        "markdown": 1503,
-        "other": 83801,
+        "java": 881751,
+        "json": 4622,
+        "markdown": 1584,
+        "other": 83023,
         "python": 6518,
         "shell": 542,
-        "sql": 96184,
-        "template": 20613,
+        "sql": 96964,
+        "template": 21852,
         "typescript": 213,
         "vue": 248,
-        "xml": 8605,
-        "yaml": 2939
+        "xml": 8552,
+        "yaml": 2970
       },
-      "scaleFileCountMatch": true
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
+      "scaleFileCountMatch": false
     },
     {
       "owner": "alibaba",
       "repo": "druid",
       "sourceId": "druid",
       "snapshotId": "fe51de02-7c14-4b3c-a8fd-28d58906c521",
-      "objectCount": 41208,
-      "linkCount": 234102,
+      "objectCount": 41932,
+      "linkCount": 4725397,
       "schemaVersion": "draft-v1",
       "fileCount": 6740,
       "javaFiles": 5359,
@@ -118,15 +127,18 @@
         "xml": 2856,
         "yaml": 408
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "alibaba",
       "repo": "nacos",
       "sourceId": "nacos",
-      "snapshotId": "922f4ddb-ca12-443b-a545-ecf14bc0f1eb",
-      "objectCount": 57387,
-      "linkCount": 435556,
+      "snapshotId": "97e4fdbb-52c4-4b63-82bd-ade699c1397a",
+      "objectCount": 69924,
+      "linkCount": 515190,
       "schemaVersion": "draft-v1",
       "fileCount": 7382,
       "javaFiles": 5442,
@@ -149,80 +161,90 @@
         "xml": 10801,
         "yaml": 2927
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "apache",
       "repo": "dubbo",
       "sourceId": "dubbo",
-      "snapshotId": "c170d16e-ae80-4dd0-b08e-62eecddc516b",
-      "objectCount": 34065,
-      "linkCount": 136879,
+      "snapshotId": "d090734f-4d24-4fb5-aee5-7941e29dab78",
+      "objectCount": 40409,
+      "linkCount": 204788,
       "schemaVersion": "draft-v1",
-      "fileCount": 4861,
-      "javaFiles": 4060,
-      "lineCount": 524398,
-      "javaLines": 484107,
+      "fileCount": 5121,
+      "javaFiles": 4242,
+      "lineCount": 579069,
+      "javaLines": 524116,
       "linesByLanguage": {
         "groovy": 1429,
         "html": 72,
-        "java": 484107,
-        "json": 88,
-        "markdown": 2675,
-        "other": 10300,
+        "java": 524116,
+        "json": 308,
+        "markdown": 8806,
+        "other": 11416,
         "properties": 520,
-        "shell": 126,
-        "xml": 20678,
-        "yaml": 4403
+        "python": 5762,
+        "shell": 178,
+        "xml": 20906,
+        "yaml": 5556
       },
-      "scaleFileCountMatch": true
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
+      "scaleFileCountMatch": false
     },
     {
       "owner": "apache",
       "repo": "fineract",
       "sourceId": "fineract",
-      "snapshotId": "ce64179e-c643-491a-ad75-91d9aa14ce39",
-      "objectCount": 54225,
-      "linkCount": 267015,
+      "snapshotId": "91fd0b23-9123-44ca-9201-9f1e71ce22f9",
+      "objectCount": 147900,
+      "linkCount": 492020,
       "schemaVersion": "draft-v1",
-      "fileCount": 9140,
-      "javaFiles": 7666,
-      "lineCount": 1541325,
-      "javaLines": 1007969,
+      "fileCount": 9220,
+      "javaFiles": 7742,
+      "lineCount": 1551678,
+      "javaLines": 1017785,
       "linesByLanguage": {
         "css": 752,
-        "gradle": 9204,
+        "gradle": 9212,
         "groovy": 395,
-        "html": 55386,
-        "java": 1007969,
+        "html": 55391,
+        "java": 1017785,
         "javascript": 4,
         "json": 5198,
         "markdown": 2151,
-        "other": 301562,
-        "properties": 2879,
+        "other": 301729,
+        "properties": 2973,
         "python": 541,
         "shell": 2091,
         "sql": 28136,
         "template": 1143,
-        "xml": 117331,
+        "xml": 117594,
         "yaml": 6583
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "apache",
       "repo": "rocketmq",
       "sourceId": "rocketmq",
-      "snapshotId": "38fd86d7-ab44-4b84-8dea-a3efb1e9c71f",
-      "objectCount": 26486,
-      "linkCount": 109906,
+      "snapshotId": "3ac732a2-2a3e-4a32-83f9-719cc5ace66b",
+      "objectCount": 40814,
+      "linkCount": 173990,
       "schemaVersion": "draft-v1",
-      "fileCount": 2805,
-      "javaFiles": 2318,
-      "lineCount": 437047,
-      "javaLines": 401952,
+      "fileCount": 2812,
+      "javaFiles": 2325,
+      "lineCount": 440140,
+      "javaLines": 405045,
       "linesByLanguage": {
-        "java": 401952,
+        "java": 405045,
         "json": 9,
         "markdown": 16126,
         "other": 9394,
@@ -233,33 +255,39 @@
         "xml": 6534,
         "yaml": 1073
       },
-      "scaleFileCountMatch": true
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
+      "scaleFileCountMatch": false
     },
     {
       "owner": "apache",
       "repo": "shardingsphere",
       "sourceId": "shardingsphere",
-      "snapshotId": "3e0820fa-a4b6-44e7-96af-76965d9067d4",
-      "objectCount": 56172,
-      "linkCount": 447822,
+      "snapshotId": "9ad0f062-4230-46d8-8ce9-5123097daac7",
+      "objectCount": 167828,
+      "linkCount": 635003,
       "schemaVersion": "draft-v1",
-      "fileCount": 17467,
-      "javaFiles": 9916,
-      "lineCount": 1501438,
-      "javaLines": 836710,
+      "fileCount": 17471,
+      "javaFiles": 9919,
+      "lineCount": 1503066,
+      "javaLines": 838128,
       "linesByLanguage": {
-        "java": 836710,
+        "java": 838128,
         "json": 17663,
-        "markdown": 105024,
-        "other": 106935,
+        "markdown": 104975,
+        "other": 107007,
         "properties": 646,
         "python": 12681,
         "shell": 2382,
         "sql": 20954,
         "template": 5678,
-        "xml": 253410,
+        "xml": 253597,
         "yaml": 139355
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -267,8 +295,8 @@
       "repo": "SpringBlade",
       "sourceId": "SpringBlade",
       "snapshotId": "779fd2e5-f19a-4ed9-82e8-180b166a9fd3",
-      "objectCount": 1073,
-      "linkCount": 3002,
+      "objectCount": 1783,
+      "linkCount": 6255,
       "schemaVersion": "draft-v1",
       "fileCount": 423,
       "javaFiles": 258,
@@ -286,26 +314,29 @@
         "xml": 2623,
         "yaml": 821
       },
-      "scaleFileCountMatch": true
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
+      "scaleFileCountMatch": false
     },
     {
       "owner": "dhis2",
       "repo": "dhis2-core",
       "sourceId": "dhis2-core",
-      "snapshotId": "0607cfca-74d2-488b-a68c-78003fd21e7d",
-      "objectCount": 63457,
-      "linkCount": 411972,
+      "snapshotId": "58a2f1c0-b6b5-43dd-918b-03ebd057b448",
+      "objectCount": 73708,
+      "linkCount": 524410,
       "schemaVersion": "draft-v1",
-      "fileCount": 10299,
-      "javaFiles": 6670,
-      "lineCount": 1621862,
-      "javaLines": 1289926,
+      "fileCount": 10302,
+      "javaFiles": 6673,
+      "lineCount": 1624798,
+      "javaLines": 1292750,
       "linesByLanguage": {
         "css": 15775,
         "html": 2360,
-        "java": 1289926,
+        "java": 1292750,
         "javascript": 39417,
-        "json": 101615,
+        "json": 101727,
         "markdown": 3623,
         "other": 24396,
         "properties": 80129,
@@ -316,6 +347,9 @@
         "xml": 17722,
         "yaml": 10563
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -323,8 +357,8 @@
       "repo": "RuoYi-Vue-Plus",
       "sourceId": "RuoYi-Vue-Plus",
       "snapshotId": "a3e8b577-e892-4d5b-986c-7691c17c952d",
-      "objectCount": 4777,
-      "linkCount": 22903,
+      "objectCount": 8692,
+      "linkCount": 42101,
       "schemaVersion": "draft-v1",
       "fileCount": 980,
       "javaFiles": 766,
@@ -342,15 +376,18 @@
         "xml": 3664,
         "yaml": 1772
       },
-      "scaleFileCountMatch": true
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
+      "scaleFileCountMatch": false
     },
     {
       "owner": "dromara",
       "repo": "dante-cloud",
       "sourceId": "dante-cloud",
       "snapshotId": "2cdd68f7-0392-4bc6-aed5-cf8a02b9f850",
-      "objectCount": 476,
-      "linkCount": 728,
+      "objectCount": 493,
+      "linkCount": 791,
       "schemaVersion": "draft-v1",
       "fileCount": 892,
       "javaFiles": 77,
@@ -368,6 +405,9 @@
         "xml": 3123,
         "yaml": 4163
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -392,6 +432,9 @@
         "vue": 12345,
         "yaml": 27
       },
+      "buildMode": "source",
+      "buildFallback": false,
+      "buildRecorded": false,
       "scaleFileCountMatch": true
     },
     {
@@ -399,8 +442,8 @@
       "repo": "eladmin",
       "sourceId": "eladmin",
       "snapshotId": "8389435e-69be-426d-af8a-1b4efc84ebe1",
-      "objectCount": 1357,
-      "linkCount": 5096,
+      "objectCount": 2330,
+      "linkCount": 8177,
       "schemaVersion": "draft-v1",
       "fileCount": 305,
       "javaFiles": 274,
@@ -416,6 +459,9 @@
         "xml": 522,
         "yaml": 385
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -423,8 +469,8 @@
       "repo": "flowable-engine",
       "sourceId": "flowable-engine",
       "snapshotId": "19d2bc30-1c94-483a-a516-875a433fc790",
-      "objectCount": 76265,
-      "linkCount": 215260,
+      "objectCount": 77167,
+      "linkCount": 312030,
       "schemaVersion": "draft-v1",
       "fileCount": 16202,
       "javaFiles": 8082,
@@ -446,30 +492,33 @@
         "xml": 193571,
         "yaml": 33249
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "hibernate",
       "repo": "hibernate-orm",
       "sourceId": "hibernate-orm",
-      "snapshotId": "6de9f800-9df6-4ebc-ab64-326062de5474",
-      "objectCount": 181041,
-      "linkCount": 421259,
+      "snapshotId": "e23cc11f-8874-4aae-a155-772976ea02fd",
+      "objectCount": 245608,
+      "linkCount": 1451316,
       "schemaVersion": "draft-v1",
-      "fileCount": 21350,
-      "javaFiles": 19263,
-      "lineCount": 2485138,
-      "javaLines": 2313672,
+      "fileCount": 21379,
+      "javaFiles": 19292,
+      "lineCount": 2488703,
+      "javaLines": 2317204,
       "linesByLanguage": {
         "css": 1234,
         "gradle": 5795,
         "groovy": 157,
         "html": 282,
-        "java": 2313672,
+        "java": 2317204,
         "json": 6,
         "kotlin": 170,
         "markdown": 1536,
-        "other": 106948,
+        "other": 106981,
         "properties": 1773,
         "shell": 2077,
         "sql": 4799,
@@ -477,6 +526,9 @@
         "xml": 41710,
         "yaml": 2396
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -484,8 +536,8 @@
       "repo": "JeecgBoot",
       "sourceId": "JeecgBoot",
       "snapshotId": "3f1b932d-de09-4b1d-9cda-d0569c3ab274",
-      "objectCount": 15697,
-      "linkCount": 116780,
+      "objectCount": 19833,
+      "linkCount": 143837,
       "schemaVersion": "draft-v1",
       "fileCount": 4020,
       "javaFiles": 995,
@@ -510,6 +562,9 @@
         "xml": 7411,
         "yaml": 21738
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -536,48 +591,54 @@
         "vue": 84912,
         "yaml": 14109
       },
+      "buildMode": "source",
+      "buildFallback": false,
+      "buildRecorded": false,
       "scaleFileCountMatch": true
     },
     {
       "owner": "keycloak",
       "repo": "keycloak",
       "sourceId": "keycloak",
-      "snapshotId": "86acc252-5c5f-451b-8175-015d1a752c09",
-      "objectCount": 92169,
-      "linkCount": 500194,
+      "snapshotId": "9513ea89-3e54-494d-8b11-65ec526cc6b1",
+      "objectCount": 98268,
+      "linkCount": 1007218,
       "schemaVersion": "draft-v1",
-      "fileCount": 13538,
-      "javaFiles": 8717,
-      "lineCount": 1853174,
-      "javaLines": 1311103,
+      "fileCount": 13545,
+      "javaFiles": 8724,
+      "lineCount": 1856388,
+      "javaLines": 1313444,
       "linesByLanguage": {
         "c": 83,
         "css": 1339,
         "html": 622,
-        "java": 1311103,
+        "java": 1313444,
         "javascript": 2002,
         "json": 88988,
-        "markdown": 8288,
-        "other": 101351,
+        "markdown": 8279,
+        "other": 102018,
         "properties": 132130,
         "python": 315,
-        "shell": 2676,
+        "shell": 2692,
         "sql": 63,
         "template": 4259,
-        "tsx": 88819,
-        "typescript": 39981,
+        "tsx": 88841,
+        "typescript": 40158,
         "xml": 42201,
         "yaml": 28954
       },
-      "scaleFileCountMatch": true
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
+      "scaleFileCountMatch": false
     },
     {
       "owner": "lenve",
       "repo": "vhr",
       "sourceId": "vhr",
       "snapshotId": "a359e4fa-2fcb-4bb4-99a2-34865cca15a9",
-      "objectCount": 991,
-      "linkCount": 1436,
+      "objectCount": 992,
+      "linkCount": 1825,
       "schemaVersion": "draft-v1",
       "fileCount": 242,
       "javaFiles": 91,
@@ -597,6 +658,9 @@
         "xml": 2990,
         "yaml": 28
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -604,8 +668,8 @@
       "repo": "litemall",
       "sourceId": "litemall",
       "snapshotId": "4de8e93f-c82b-451f-aac3-c1a8b852d3f0",
-      "objectCount": 13172,
-      "linkCount": 34102,
+      "objectCount": 13409,
+      "linkCount": 43055,
       "schemaVersion": "draft-v1",
       "fileCount": 1591,
       "javaFiles": 333,
@@ -626,6 +690,9 @@
         "xml": 18514,
         "yaml": 808
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -650,6 +717,9 @@
         "typescript": 7403,
         "vue": 13433
       },
+      "buildMode": "source",
+      "buildFallback": false,
+      "buildRecorded": false,
       "scaleFileCountMatch": true
     },
     {
@@ -657,8 +727,8 @@
       "repo": "mall-swarm",
       "sourceId": "mall-swarm",
       "snapshotId": "867c82e8-a3d7-4cea-88b2-af876cc96ca8",
-      "objectCount": 14878,
-      "linkCount": 36007,
+      "objectCount": 24051,
+      "linkCount": 74560,
       "schemaVersion": "draft-v1",
       "fileCount": 782,
       "javaFiles": 533,
@@ -674,6 +744,9 @@
         "xml": 23247,
         "yaml": 1424
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -681,8 +754,8 @@
       "repo": "mall",
       "sourceId": "mall",
       "snapshotId": "104877ef-6bea-4bd5-9035-8c96e0d2b051",
-      "objectCount": 14527,
-      "linkCount": 35226,
+      "objectCount": 23892,
+      "linkCount": 74267,
       "schemaVersion": "draft-v1",
       "fileCount": 717,
       "javaFiles": 524,
@@ -699,6 +772,9 @@
         "xml": 22947,
         "yaml": 625
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -706,8 +782,8 @@
       "repo": "metersphere",
       "sourceId": "metersphere",
       "snapshotId": "a5733632-bd03-472a-ae90-94b73a5137a3",
-      "objectCount": 43718,
-      "linkCount": 157807,
+      "objectCount": 76947,
+      "linkCount": 321858,
       "schemaVersion": "draft-v1",
       "fileCount": 4716,
       "javaFiles": 2706,
@@ -730,7 +806,10 @@
         "xml": 69062,
         "yaml": 528
       },
-      "scaleFileCountMatch": true
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
+      "scaleFileCountMatch": false
     },
     {
       "owner": "newbee-ltd",
@@ -753,6 +832,9 @@
         "other": 2552,
         "vue": 3128
       },
+      "buildMode": "source",
+      "buildFallback": false,
+      "buildRecorded": false,
       "scaleFileCountMatch": true
     },
     {
@@ -760,8 +842,8 @@
       "repo": "newbee-mall",
       "sourceId": "newbee-mall",
       "snapshotId": "fad84fb5-eeac-4573-8efa-7275951f9b90",
-      "objectCount": 933,
-      "linkCount": 1470,
+      "objectCount": 936,
+      "linkCount": 2439,
       "schemaVersion": "draft-v1",
       "fileCount": 318,
       "javaFiles": 88,
@@ -778,25 +860,28 @@
         "sql": 1024,
         "xml": 1935
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "o2oa",
       "repo": "o2oa",
       "sourceId": "o2oa",
-      "snapshotId": "c19b3102-799d-4fe2-ace9-d408762e19a5",
-      "objectCount": 70501,
-      "linkCount": 710059,
+      "snapshotId": "0218e148-cea9-4cca-9a3d-dafcdf537980",
+      "objectCount": 77534,
+      "linkCount": 902088,
       "schemaVersion": "draft-v1",
-      "fileCount": 27933,
-      "javaFiles": 7824,
-      "lineCount": 2751818,
-      "javaLines": 773636,
+      "fileCount": 27937,
+      "javaFiles": 7828,
+      "lineCount": 2752717,
+      "javaLines": 774243,
       "linesByLanguage": {
         "css": 114093,
-        "html": 136695,
-        "java": 773636,
-        "javascript": 1219360,
+        "html": 136717,
+        "java": 774243,
+        "javascript": 1219630,
         "json": 228361,
         "markdown": 12580,
         "other": 176303,
@@ -807,7 +892,10 @@
         "xml": 9110,
         "yaml": 23
       },
-      "scaleFileCountMatch": true
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
+      "scaleFileCountMatch": false
     },
     {
       "owner": "pig-mesh",
@@ -832,6 +920,9 @@
         "vue": 34651,
         "yaml": 167
       },
+      "buildMode": "source",
+      "buildFallback": false,
+      "buildRecorded": false,
       "scaleFileCountMatch": true
     },
     {
@@ -839,8 +930,8 @@
       "repo": "pig",
       "sourceId": "pig",
       "snapshotId": "3d9872f0-e562-470e-8343-abbaa8ac4250",
-      "objectCount": 2546,
-      "linkCount": 7737,
+      "objectCount": 5344,
+      "linkCount": 21419,
       "schemaVersion": "draft-v1",
       "fileCount": 708,
       "javaFiles": 563,
@@ -860,6 +951,9 @@
         "xml": 4251,
         "yaml": 669
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -867,8 +961,8 @@
       "repo": "renren-fast",
       "sourceId": "renren-fast",
       "snapshotId": "41ba483e-3dd4-4b43-83f2-801874e79b78",
-      "objectCount": 777,
-      "linkCount": 3326,
+      "objectCount": 1086,
+      "linkCount": 4985,
       "schemaVersion": "draft-v1",
       "fileCount": 223,
       "javaFiles": 143,
@@ -885,28 +979,31 @@
         "xml": 504,
         "yaml": 1897
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "spring-projects",
       "repo": "spring-boot",
       "sourceId": "spring-boot",
-      "snapshotId": "4b21f1bf-be0d-426d-80ba-72931a699838",
-      "objectCount": 65047,
-      "linkCount": 141756,
+      "snapshotId": "3dd6e91e-69f4-4030-b39b-162d02d35b18",
+      "objectCount": 77098,
+      "linkCount": 233307,
       "schemaVersion": "draft-v1",
       "fileCount": 11620,
       "javaFiles": 8443,
-      "lineCount": 922863,
-      "javaLines": 752549,
+      "lineCount": 922852,
+      "javaLines": 752539,
       "linesByLanguage": {
         "css": 72,
         "gradle": 25007,
         "groovy": 503,
         "html": 1521,
-        "java": 752549,
+        "java": 752539,
         "javascript": 11709,
-        "json": 59704,
+        "json": 59703,
         "kotlin": 10397,
         "markdown": 68,
         "other": 44727,
@@ -916,26 +1013,29 @@
         "xml": 10307,
         "yaml": 4065
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "spring-projects",
       "repo": "spring-framework",
       "sourceId": "spring-framework",
-      "snapshotId": "e79b478f-65a7-4914-8326-264a83be1821",
-      "objectCount": 105969,
-      "linkCount": 286288,
+      "snapshotId": "66d8aa89-2db2-4c86-b600-fdb8b1fbfaad",
+      "objectCount": 120555,
+      "linkCount": 597646,
       "schemaVersion": "draft-v1",
       "fileCount": 11402,
       "javaFiles": 9244,
-      "lineCount": 1595394,
-      "javaLines": 1430520,
+      "lineCount": 1595744,
+      "javaLines": 1430870,
       "linesByLanguage": {
         "css": 49,
         "gradle": 2033,
         "groovy": 311,
         "html": 44,
-        "java": 1430520,
+        "java": 1430870,
         "javascript": 40,
         "json": 567,
         "kotlin": 31949,
@@ -948,33 +1048,39 @@
         "xml": 18988,
         "yaml": 1202
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "spring-projects",
       "repo": "spring-petclinic",
       "sourceId": "spring-petclinic",
-      "snapshotId": "0a2d31b0-3700-4f4b-9067-e1455b3146d5",
-      "objectCount": 283,
-      "linkCount": 626,
+      "snapshotId": "4a540109-8f06-4b11-8e22-fcf40b2469e7",
+      "objectCount": 285,
+      "linkCount": 780,
       "schemaVersion": "draft-v1",
-      "fileCount": 131,
+      "fileCount": 133,
       "javaFiles": 50,
-      "lineCount": 27641,
-      "javaLines": 4281,
+      "lineCount": 27735,
+      "javaLines": 4304,
       "linesByLanguage": {
-        "css": 9920,
-        "gradle": 98,
+        "css": 9930,
+        "gradle": 128,
         "html": 546,
-        "java": 4281,
-        "json": 25,
+        "java": 4304,
+        "json": 49,
         "markdown": 181,
-        "other": 10939,
-        "properties": 577,
+        "other": 10973,
+        "properties": 581,
         "sql": 344,
-        "xml": 470,
+        "xml": 439,
         "yaml": 260
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -982,8 +1088,8 @@
       "repo": "Guns",
       "sourceId": "Guns",
       "snapshotId": "9dda3f5a-6028-4c79-96a9-a003d0a2d60a",
-      "objectCount": 1377,
-      "linkCount": 10042,
+      "objectCount": 1380,
+      "linkCount": 10057,
       "schemaVersion": "draft-v1",
       "fileCount": 406,
       "javaFiles": 18,
@@ -1002,33 +1108,40 @@
         "xml": 280,
         "yaml": 110
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
       "owner": "thinkgem",
       "repo": "jeesite",
       "sourceId": "jeesite",
-      "snapshotId": "77063f14-4ca4-4325-bba8-d6dff86c76ea",
-      "objectCount": 2670,
-      "linkCount": 14623,
+      "snapshotId": "5cc243fe-a789-4551-a5e0-353251110358",
+      "objectCount": 2800,
+      "linkCount": 15655,
       "schemaVersion": "draft-v1",
-      "fileCount": 845,
+      "fileCount": 887,
       "javaFiles": 0,
-      "lineCount": 92527,
+      "lineCount": 97570,
       "javaLines": 0,
       "linesByLanguage": {
-        "css": 3050,
+        "css": 3051,
         "html": 28,
         "javascript": 27,
-        "json": 867,
-        "markdown": 1110,
-        "other": 645,
+        "json": 911,
+        "markdown": 1135,
+        "other": 642,
         "shell": 15,
-        "tsx": 1047,
-        "typescript": 29712,
-        "vue": 45974,
-        "yaml": 10052
+        "tsx": 1057,
+        "typescript": 30966,
+        "vue": 49528,
+        "xml": 30,
+        "yaml": 10180
       },
+      "buildMode": "source",
+      "buildFallback": false,
+      "buildRecorded": false,
       "scaleFileCountMatch": true
     },
     {
@@ -1036,8 +1149,8 @@
       "repo": "RuoYi-Cloud",
       "sourceId": "RuoYi-Cloud",
       "snapshotId": "e7f1c4d0-d7fc-49b9-89b4-1f4f148f6e3b",
-      "objectCount": 2532,
-      "linkCount": 8741,
+      "objectCount": 2621,
+      "linkCount": 11817,
       "schemaVersion": "draft-v1",
       "fileCount": 407,
       "javaFiles": 274,
@@ -1054,6 +1167,9 @@
         "xml": 4154,
         "yaml": 341
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -1061,8 +1177,8 @@
       "repo": "RuoYi-Vue",
       "sourceId": "RuoYi-Vue",
       "snapshotId": "756caa24-290f-4434-bc96-79bf4d4ff562",
-      "objectCount": 2560,
-      "linkCount": 7765,
+      "objectCount": 2655,
+      "linkCount": 10965,
       "schemaVersion": "draft-v1",
       "fileCount": 334,
       "javaFiles": 266,
@@ -1079,6 +1195,9 @@
         "xml": 2982,
         "yaml": 221
       },
+      "buildMode": "bytecode",
+      "buildFallback": false,
+      "buildRecorded": true,
       "scaleFileCountMatch": true
     },
     {
@@ -1103,32 +1222,38 @@
         "vue": 18451,
         "yaml": 1
       },
+      "buildMode": "source",
+      "buildFallback": false,
+      "buildRecorded": false,
       "scaleFileCountMatch": true
     },
     {
       "owner": "yudaocode",
       "repo": "yudao-ui-admin-vue3",
       "sourceId": "yudao-ui-admin-vue3",
-      "snapshotId": "5ddd7597-f59f-4468-95c3-4724519d3d41",
-      "objectCount": 16456,
-      "linkCount": 3065439,
+      "snapshotId": "0cc051e4-30d7-4638-a761-001807eefe2a",
+      "objectCount": 18094,
+      "linkCount": 3169426,
       "schemaVersion": "draft-v1",
-      "fileCount": 3274,
+      "fileCount": 3540,
       "javaFiles": 0,
-      "lineCount": 509620,
+      "lineCount": 941407,
       "javaLines": 0,
       "linesByLanguage": {
-        "css": 1697,
+        "css": 2966,
         "html": 121,
         "javascript": 19319,
-        "json": 4881,
+        "json": 350683,
         "markdown": 428,
-        "other": 681,
+        "other": 694,
         "tsx": 849,
-        "typescript": 81269,
-        "vue": 389145,
-        "yaml": 11230
+        "typescript": 129733,
+        "vue": 425306,
+        "yaml": 11308
       },
+      "buildMode": "source",
+      "buildFallback": false,
+      "buildRecorded": false,
       "scaleFileCountMatch": true
     }
   ],
@@ -1531,12 +1656,12 @@
           "reason": "无 Package 对象（分母为 0）"
         }
       ],
-      "mean": 0.245933,
+      "mean": 0.244845,
       "percentiles": {
         "p25": 0.090909,
         "p50": 0.212598,
         "p75": 0.42233,
-        "p90": 0.50306
+        "p90": 0.497902
       },
       "percentileMethod": "nearest-rank (Schema §4.2)"
     },
@@ -1606,11 +1731,11 @@
           "reason": "无 Module 对象（纯后端仓库——按口径置空）"
         }
       ],
-      "mean": 0.009686,
+      "mean": 0.008357,
       "percentiles": {
         "p25": 0.0,
         "p50": 0.0,
-        "p75": 0.003007,
+        "p75": 0.002799,
         "p90": 0.011538
       },
       "percentileMethod": "nearest-rank (Schema §4.2)"
@@ -1657,12 +1782,12 @@
           "reason": "无 Package 对象（分母为 0）"
         }
       ],
-      "mean": 5.089442,
+      "mean": 5.073476,
       "percentiles": {
         "p25": 2.3617,
-        "p50": 4.6343,
-        "p75": 7.6119,
-        "p90": 9.1023
+        "p50": 4.3008,
+        "p75": 7.5628,
+        "p90": 9.0915
       },
       "percentileMethod": "nearest-rank (Schema §4.2)"
     },
@@ -1708,12 +1833,12 @@
           "reason": "无 Class 对象（分母为 0）"
         }
       ],
-      "mean": 0.035602,
+      "mean": 0.032491,
       "percentiles": {
-        "p25": 0.006193,
-        "p50": 0.02531,
-        "p75": 0.035711,
-        "p90": 0.082058
+        "p25": 0.004202,
+        "p50": 0.022345,
+        "p75": 0.032854,
+        "p90": 0.079823
       },
       "percentileMethod": "nearest-rank (Schema §4.2)"
     },
@@ -1823,12 +1948,12 @@
           "reason": "无 Component 对象（纯后端仓库——按口径置空）"
         }
       ],
-      "mean": 0.351218,
+      "mean": 0.351147,
       "percentiles": {
         "p25": 0.0503,
         "p50": 0.2294,
         "p75": 0.3359,
-        "p90": 1.0
+        "p90": 1.0051
       },
       "percentileMethod": "nearest-rank (Schema §4.2)"
     },
@@ -2049,7 +2174,7 @@
           "reason": "无 complexity 非 null 的 Method（分母为 0）"
         }
       ],
-      "mean": 2.757576,
+      "mean": 2.787879,
       "percentiles": {
         "p25": 2,
         "p50": 3,
@@ -2100,14 +2225,116 @@
           "reason": "无 Method 对象（分母为 0）"
         }
       ],
-      "mean": 0.108949,
+      "mean": 0.085048,
       "percentiles": {
-        "p25": 0.004317,
-        "p50": 0.039664,
-        "p75": 0.16723,
-        "p90": 0.301365
+        "p25": 0.004043,
+        "p50": 0.01976,
+        "p75": 0.132038,
+        "p90": 0.254461
       },
-      "percentileMethod": "nearest-rank (Schema §4.2)"
+      "percentileMethod": "nearest-rank (Schema §4.2)",
+      "calibers": {
+        "allMethods": {
+          "id": "allMethods",
+          "label": "全部方法",
+          "N": 33,
+          "missing": 8,
+          "missingRepos": [
+            {
+              "repo": "elunez/eladmin-web",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "jeecgboot/jeecgboot-vue3",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "macrozheng/mall-admin-web",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "newbee-ltd/newbee-mall-vue3-app",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "pig-mesh/pig-ui",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "thinkgem/jeesite",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "yangzongzhuan/RuoYi-Vue3",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "yudaocode/yudao-ui-admin-vue3",
+              "reason": "无 Method 对象（分母为 0）"
+            }
+          ],
+          "published": true,
+          "mean": 0.085048,
+          "percentiles": {
+            "p25": 0.004043,
+            "p50": 0.01976,
+            "p75": 0.132038,
+            "p90": 0.254461
+          },
+          "percentileMethod": "nearest-rank (Schema §4.2)",
+          "basis": "分子：标记为测试的方法；分母：全部方法（含字节码补全方法）"
+        },
+        "sourceAnchored": {
+          "id": "sourceAnchored",
+          "label": "有源码方法体",
+          "N": 33,
+          "missing": 8,
+          "missingRepos": [
+            {
+              "repo": "elunez/eladmin-web",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "jeecgboot/jeecgboot-vue3",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "macrozheng/mall-admin-web",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "newbee-ltd/newbee-mall-vue3-app",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "pig-mesh/pig-ui",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "thinkgem/jeesite",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "yangzongzhuan/RuoYi-Vue3",
+              "reason": "无 Method 对象（分母为 0）"
+            },
+            {
+              "repo": "yudaocode/yudao-ui-admin-vue3",
+              "reason": "无 Method 对象（分母为 0）"
+            }
+          ],
+          "published": true,
+          "mean": 0.119937,
+          "percentiles": {
+            "p25": 0.004648,
+            "p50": 0.043481,
+            "p75": 0.178773,
+            "p90": 0.329462
+          },
+          "percentileMethod": "nearest-rank (Schema §4.2)",
+          "basis": "分子：标记为测试且有源码方法体（lineCount > 0）的方法；分母：有源码方法体的方法"
+        }
+      }
     },
     "C4": {
       "id": "C4",
@@ -2151,12 +2378,12 @@
           "reason": "无 Method 对象（分母为 0）"
         }
       ],
-      "mean": 0.005094,
+      "mean": 0.005117,
       "percentiles": {
         "p25": 0.001379,
         "p50": 0.003014,
-        "p75": 0.007258,
-        "p90": 0.014689
+        "p75": 0.007249,
+        "p90": 0.01455
       },
       "percentileMethod": "nearest-rank (Schema §4.2)"
     },
@@ -2445,13 +2672,13 @@
           "missing": 0,
           "missingRepos": [],
           "min": 59,
-          "max": 27933,
-          "mean": 4973.073171,
+          "max": 27937,
+          "mean": 4994.268293,
           "percentiles": {
             "p25": 406,
             "p50": 1424,
             "p75": 7382,
-            "p90": 13538
+            "p90": 13545
           }
         },
         "javaFiles": {
@@ -2459,8 +2686,8 @@
           "missing": 0,
           "missingRepos": [],
           "min": 0,
-          "max": 19263,
-          "mean": 3053.707317,
+          "max": 19292,
+          "mean": 3065.414634,
           "percentiles": {
             "p25": 77,
             "p50": 533,
@@ -2473,13 +2700,13 @@
           "missing": 0,
           "missingRepos": [],
           "min": 10854,
-          "max": 2751818,
-          "mean": 607816.292683,
+          "max": 2752717,
+          "mean": 622495.292683,
           "percentiles": {
             "p25": 43949,
             "p50": 173262,
-            "p75": 922863,
-            "p90": 1621862
+            "p75": 941407,
+            "p90": 1624798
           }
         },
         "javaLines": {
@@ -2487,24 +2714,99 @@
           "missing": 0,
           "missingRepos": [],
           "min": 0,
-          "max": 2313672,
-          "mean": 383315.02439,
+          "max": 2317204,
+          "mean": 386896.439024,
           "percentiles": {
             "p25": 5581,
             "p50": 85434,
-            "p75": 752549,
+            "p75": 752539,
             "p90": 1086949
           }
         }
       },
       "fileCountMatch": {
-        "match": 41,
-        "mismatch": 0,
+        "match": 33,
+        "mismatch": 8,
         "unknown": 0,
-        "mismatchRepos": []
+        "mismatchRepos": [
+          "YunaiV/ruoyi-vue-pro",
+          "apache/dubbo",
+          "apache/rocketmq",
+          "chillzhuang/SpringBlade",
+          "dromara/RuoYi-Vue-Plus",
+          "keycloak/keycloak",
+          "metersphere/metersphere",
+          "o2oa/o2oa"
+        ]
       },
       "percentileMethod": "nearest-rank (Schema §4.2)",
       "basis": "各 report metrics.D3.scale（scan-one.sh clone 后 repo-scale.py 采集——文件数 = tracked 剔除分析器跳过目录与非普通文件，与服务端 Repository.fileCount 同口径并对照；行数 = 文本文件物理行数，含注释与空行，非 SLOC；java 为主指标）——描述面不进分位分母，统计量守门与指标同口径"
+    },
+    "build": {
+      "id": "build",
+      "name": "scan-mode",
+      "label": "扫描模式分布",
+      "domain": "D",
+      "direction": "none",
+      "byMode": {
+        "bytecode": [
+          "Activiti/Activiti",
+          "BroadleafCommerce/BroadleafCommerce",
+          "YunaiV/ruoyi-vue-pro",
+          "alibaba/druid",
+          "alibaba/nacos",
+          "apache/dubbo",
+          "apache/fineract",
+          "apache/rocketmq",
+          "apache/shardingsphere",
+          "chillzhuang/SpringBlade",
+          "dhis2/dhis2-core",
+          "dromara/RuoYi-Vue-Plus",
+          "dromara/dante-cloud",
+          "elunez/eladmin",
+          "flowable/flowable-engine",
+          "hibernate/hibernate-orm",
+          "jeecgboot/JeecgBoot",
+          "keycloak/keycloak",
+          "lenve/vhr",
+          "linlinjava/litemall",
+          "macrozheng/mall-swarm",
+          "macrozheng/mall",
+          "metersphere/metersphere",
+          "newbee-ltd/newbee-mall",
+          "o2oa/o2oa",
+          "pig-mesh/pig",
+          "renrenio/renren-fast",
+          "spring-projects/spring-boot",
+          "spring-projects/spring-framework",
+          "spring-projects/spring-petclinic",
+          "stylefeng/Guns",
+          "yangzongzhuan/RuoYi-Cloud",
+          "yangzongzhuan/RuoYi-Vue"
+        ],
+        "source": [
+          "elunez/eladmin-web",
+          "jeecgboot/jeecgboot-vue3",
+          "macrozheng/mall-admin-web",
+          "newbee-ltd/newbee-mall-vue3-app",
+          "pig-mesh/pig-ui",
+          "thinkgem/jeesite",
+          "yangzongzhuan/RuoYi-Vue3",
+          "yudaocode/yudao-ui-admin-vue3"
+        ]
+      },
+      "sourceFallback": [],
+      "noRecord": [
+        "elunez/eladmin-web",
+        "jeecgboot/jeecgboot-vue3",
+        "macrozheng/mall-admin-web",
+        "newbee-ltd/newbee-mall-vue3-app",
+        "pig-mesh/pig-ui",
+        "thinkgem/jeesite",
+        "yangzongzhuan/RuoYi-Vue3",
+        "yudaocode/yudao-ui-admin-vue3"
+      ],
+      "basis": "各 report.build（scan-one.sh 编译子步——配置了构建且编译成功 = bytecode，其余 = source；sourceFallback = 配置了构建但编译失败回退源码；noRecord = 没有编译记录：未配置构建，或编译子步上线前扫的——均按源码模式解读）。两种模式的规模类数字不可直接比较"
     }
   }
 }
