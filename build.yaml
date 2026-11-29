@@ -193,6 +193,9 @@ builds:
     repo: keycloak
     tool: maven
     jdk: 21
+    # run #58：构建用到本仓自己的 theme-verifier-maven-plugin，其描述文件在插件模块的 process-classes
+    # 阶段才生成，只跑 compile 加载不到（"No plugin descriptor found"）——与 dubbo 同一形态。
+    mavenPhase: process-classes
   - owner: flowable
     repo: flowable-engine
     tool: maven
