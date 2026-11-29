@@ -2,7 +2,7 @@
 
 [English](PIPELINE.md) | 简体中文
 
-[参考线](../README_zh-cn.md)背后的 41 个系统是如何被扫描、度量和复核的。当前基线：run #36（`45829165719`），2026-11-26T13:26:27Z 至 2026-11-26T18:13:24Z UTC（4h 46m 57s）。
+[参考线](../README_zh-cn.md)背后的 41 个系统是如何被扫描、度量和复核的。当前基线：run #63（`46263587349`），2026-11-29T12:41:26Z 至 2026-11-29T17:21:28Z UTC（4h 40m 02s）。
 
 ## 目录结构
 
@@ -14,6 +14,11 @@
 | `scripts/preflight-skip.sh` | 零漂移短路（远端 HEAD 与 report 新鲜度命中即整仓跳过） |
 | `scripts/scan-one.sh` | 单仓扫描：clone 后 `ke import start`（默认 `--defer-projection`） |
 | `scripts/repo-scale.py` | 仓规模采集（文件数 / 行数，分语言），clone 之后立即执行 |
+| `scripts/build-step.sh` | 编译子步：对 `build.yaml` 里配置的仓在 clone 后编译（Maven `compile` + `test-compile`，或 Gradle wrapper）；编译失败回退只扫源码并标注 |
+| `scripts/scan-matrix.sh` | 生成扫描矩阵：`repos.yaml` 去掉 skip 的仓，逐条并入 `build.yaml` 配置，可按 `scan_repos` 收窄 |
+| `build.yaml` | 逐仓构建配置：工具、JDK、构建根目录（没有条目 = 只扫源码） |
+| `build/{owner}/{repo}.json` | 配置了构建的仓最近一次扫描的编译记录（命令、退出码、耗时、编译输出末尾） |
+| `docs/BUILD_LOG_zh-cn.md` | 配置了构建的各系统的扫描模式；回退的仓逐个列出 |
 | `scripts/compute-metrics.py` | 单仓指标计算，产出 `reports/{owner}/{repo}.json`（分子分母与溯源信息，可复算） |
 | `scripts/graph-metrics.py` | 链路类指标的图形态重算与双路径等价比对（`--compare`，MISMATCH exit 2） |
 | `scripts/pipeline-status.sh` | 四个子步的结论落盘到 `pipeline-status/{owner}/{repo}.json` |
@@ -32,7 +37,7 @@
 
 ```
 preflight（零漂移短路）
-  1. scan         clone 后 import --defer-projection（仅 MySQL 落库）
+  1. scan         clone →（配置了构建的仓：编译）→ import --defer-projection（仅 MySQL 落库）
   2. projection   ke project <snapshotId>（Neo4j 投影）
   3. metrics      compute-metrics.py（MySQL 直查）
   4. consistency   graph-metrics.py --compare（仅链路类指标：图形态重算 + 双路径等价比对）
@@ -40,16 +45,24 @@ preflight（零漂移短路）
 census           聚合成功产物，汇总全部仓子步结论，并与扫描矩阵对账
 ```
 
-- **触发**：push 修改 `repos.yaml`、Actions 页手动触发（可选 `scan_force`）、月度 schedule `0 2 1 * *`。run 级 `concurrency` 让三触发面互斥。
+- **触发**：push 修改 `repos.yaml`、Actions 页手动触发（可选 `scan_force`；`scan_repos` 只重跑列出的仓）、月度 schedule `0 2 1 * *`。run 级 `concurrency` 让三触发面互斥。
 - **默认轨去重**：仓 HEAD 与 CLI 版本均未变时，preflight 直接跳过整个 job。
 - **并发护栏**：`max-parallel: 1` 单仓串行，投影天然独占窗口。
 - **文档**：census 提交后，`render-docs.py` 重建 `README.md` 与 `docs/`，`validate-docs.py` 核对后一并提交。不是全部仓通过管线就不写。
+## 编译子步与扫描模式
+
+`build.yaml` 里列出的系统在 clone 之后、导入之前按指定的 JDK 编译。仓内有编译产物时，分析器从字节码读调用链接，并补出源码里没有显式写出的方法（生成的 getter、setter、builder）：bytecode 模式。
+
+编译失败不算管线失败：该系统改为只扫源码，回退在它的 report、pipeline-status 和 [docs/BUILD_LOG_zh-cn.md](BUILD_LOG_zh-cn.md) 里都有标注，编译输出的末尾保留在 `build/{owner}/{repo}.json`。
+
+两种模式下的方法数与链接数不可直接比较。
+
 
 ## 核对了什么、没核对什么
 
 - **管线子步。**四个子步 41/41 全部完成，失败 0 个。
 - **链路类指标。**第 4 步只覆盖链路类指标，不能作为 README 上已发布参考线的证据；后者的复核情况见 [docs/METRICS_zh-cn.md](METRICS_zh-cn.md)。
-- **文件数。**规模采集的文件数与服务端 `Repository.fileCount` 在 41/41 个仓上一致（不一致 0，未知 0）。
+- **文件数。**规模采集的文件数与服务端 `Repository.fileCount` 在 33/41 个仓上一致（不一致 8，未知 0）。
 - **对账。**每个扫描步骤末行的 `objectCount` 与平台快照列表一致，各仓 report 与 pipeline-status 的 snapshotId / objectCount / sourceHead 三者一致。
 
 ## census 守门
@@ -89,4 +102,4 @@ bash scripts/scan-one.sh
 - 判别：force 轨 summary `status == "completed"`（重建）；默认轨同 HEAD 为 `"skipped"`（数值不变）。
 - 口径分界：force 重扫 commit 即口径前后的自然分界（git 历史可追溯）。
 
-[基线扫描记录](https://github.com/asdm-ai/asdm-ke-index/actions/runs/45829165719)
+[基线扫描记录](https://github.com/asdm-ai/asdm-ke-index/actions/runs/46263587349)
