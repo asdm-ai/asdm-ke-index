@@ -19,7 +19,7 @@
       "-B",
       "-ntp",
       "-DskipTests",
-      "compile"
+      "process-classes"
     ],
     [
       "./mvnw",
@@ -37,16 +37,10 @@
     "other": 0
   },
   "durationSec": {
-    "compile": 94,
+    "compile": 165,
     "testCompile": 0
   },
   "logTail": [
-    "[INFO] Keycloak SCIM Base Testsuite Parent ................ SKIPPED",
-    "[INFO] Keycloak Test Framework - SCIM Server extension .... SKIPPED",
-    "[INFO] Keycloak SCIM Base Testsuite ....................... SKIPPED",
-    "[INFO] Keycloak SCIM Parent ............................... SKIPPED",
-    "[INFO] Keycloak SSF Base Testsuite Parent ................. SKIPPED",
-    "[INFO] Keycloak SSF Base Testsuite ........................ SKIPPED",
     "[INFO] Keycloak SSF Parent ................................ SKIPPED",
     "[INFO] Keycloak AuthZen Base Testsuite Parent ............. SKIPPED",
     "[INFO] Keycloak Test Framework - AuthZen Client extension . SKIPPED",
@@ -91,15 +85,21 @@
     "[INFO] ------------------------------------------------------------------------",
     "[INFO] BUILD FAILURE",
     "[INFO] ------------------------------------------------------------------------",
-    "[INFO] Total time:  01:29 min",
-    "[INFO] Finished at: 2026-11-29T09:10:31Z",
+    "[INFO] Total time:  02:38 min",
+    "[INFO] Finished at: 2026-11-29T10:26:03Z",
     "[INFO] ------------------------------------------------------------------------",
-    "[ERROR] Failed to parse plugin descriptor for org.keycloak:theme-verifier-maven-plugin:999.0.0-SNAPSHOT (/home/runner/work/_temp/clone-buckets/keycloak/misc/theme-verifier/target/classes): No plugin descriptor found at META-INF/maven/plugin.xml -> [Help 1]",
+    "[ERROR] Failed to execute goal on project keycloak-quarkus-dist: Could not resolve dependencies for project org.keycloak:keycloak-quarkus-dist:pom:999.0.0-SNAPSHOT",
+    "[ERROR] dependency: org.keycloak:keycloak-client-cli-dist:zip:999.0.0-SNAPSHOT (compile)",
+    "[ERROR] \tCould not find artifact org.keycloak:keycloak-client-cli-dist:zip:999.0.0-SNAPSHOT",
+    "[ERROR] -> [Help 1]",
     "[ERROR] ",
     "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
     "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
     "[ERROR] ",
     "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
-    "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginDescriptorParsingException"
+    "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException",
+    "[ERROR] ",
+    "[ERROR] After correcting the problems, you can resume the build with the command",
+    "[ERROR]   mvn <args> -rf :keycloak-quarkus-dist"
   ]
 }
