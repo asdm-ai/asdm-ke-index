@@ -150,14 +150,21 @@ builds:
     jdk: 21
 
   # ---- 批 5：B / C 层，Gradle 多模块（4）----
+  # run #54（2026-11-29）：spring-framework 编译通过并切换；另三个仓的 Gradle 构建失败后回退源码模式——
+  # 都是条目配置与上游 HEAD 不符，按下述修正后重跑。
   - owner: apache
     repo: fineract
     tool: gradle
     jdk: 25
+    # fineract 的 build.gradle 用 GitVersionValueSource（git describe 匹配 tag）推导版本号，
+    # CI 的 --depth 1 克隆里没有 tag → "couldn't find matching tag in shallow git repository"。
+    # 该类支持系统属性 versioning.disable=true 跳过推导（版本停在 0.0.0-SNAPSHOT，不影响 compileJava）。
+    args: ["-Dversioning.disable=true"]
   - owner: spring-projects
     repo: spring-boot
     tool: gradle
-    jdk: 17
+    jdk: 25
+    # 上游 HEAD 已要求 Java 25 构建："This project should be built with Java 25 or above"（此前为 17）。
   - owner: spring-projects
     repo: spring-framework
     tool: gradle
@@ -165,7 +172,8 @@ builds:
   - owner: hibernate
     repo: hibernate-orm
     tool: gradle
-    jdk: 17
+    jdk: 25
+    # settings.gradle 的 jdks-settings 插件要求 "at least JDK 25"（此前为 17）。
 
   # ---- 批 6：C 层，Maven（5）----
   - owner: keycloak
