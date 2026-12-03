@@ -5,7 +5,8 @@
 # 用法：KE_API_KEY=<key> bash scripts/install-cli.sh [安装目录]
 #       （缺省安装目录 $PWD/ke-cli）
 # 流程：manifest latest → 版本断言 → 下载 zip + .sha256 → 对账 → 解压 →
-#       npm ci --omit=dev → bin/ke symlink → ke --version 断言（R6——锁 latest 并断言版本）
+#       npm ci --omit=dev → bin/ke symlink（+ bin/aos 兼容别名）→ ke / aos --version 断言
+#       （R6——锁 latest 并断言版本）
 # 调用形态：安装后以 ke 指令统一调用（bin/ 内制品文件名为 ke.cjs——npm bin 契约
 #       声明 ke 入口但私有 zip 分发不走 npm 全局装配，故手工建 symlink；
 #       调用方负责将 <安装目录>/bin 注入 PATH，如 GITHUB_PATH / export PATH）
@@ -61,6 +62,9 @@ unzip -q -o "$TMP/$ZIP_NAME" -d "$DEST"
 # 但私有 zip 分发不产生 npm 全局装配的 symlink）——手工建相对 symlink，
 # 调用方将 $DEST/bin 注入 PATH 后即可 ke 指令调用
 ln -sf ke.cjs "$DEST/bin/ke"
+# aos 兼容别名（aos 为 ke 的旧名，长期保留）：同目录相对链 aos → ke
+# （CI runner 为全新目录，无条件注册——不做冲突检测）
+ln -sf ke "$DEST/bin/aos"
 
 echo "== 版本断言（ke 指令形态）=="
 VERSION=$(PATH="$DEST/bin:$PATH" ke --version)
@@ -69,4 +73,10 @@ if [ "$VERSION" != "$EXPECTED_VERSION" ]; then
   echo "FAIL: ke --version $VERSION != expected $EXPECTED_VERSION" >&2
   exit 1
 fi
-echo "install-cli: OK → $DEST（ke 指令入口：$DEST/bin/ke）"
+# 别名一致性断言：aos 与 ke 必须同版本
+AOS_VERSION=$(PATH="$DEST/bin:$PATH" aos --version)
+if [ "$AOS_VERSION" != "$VERSION" ]; then
+  echo "FAIL: aos --version $AOS_VERSION != ke $VERSION" >&2
+  exit 1
+fi
+echo "install-cli: OK → ${DEST}（ke 指令入口：${DEST}/bin/ke；兼容别名：${DEST}/bin/aos）"
