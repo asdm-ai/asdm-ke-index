@@ -92,7 +92,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ${{ runner.temp }}/ke-cli
-          key: ke-cli-0.3.11-ubuntu-x64
+          key: ke-cli-0.3.12-ubuntu-x64
 
       - name: Prepare KE CLI (install or cache-hit + PATH)
         if: steps.anchor.outputs.skip != 'true'
