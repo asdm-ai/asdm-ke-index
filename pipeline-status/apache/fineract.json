@@ -2,9 +2,9 @@
   "schemaVersion": "pipeline-status-v1",
   "owner": "apache",
   "repo": "fineract",
-  "sourceHead": "a051dc147bfb91f702ee8fb1fc4a7112a64e52ee",
-  "snapshotId": "91fd0b23-9123-44ca-9201-9f1e71ce22f9",
-  "objectCount": 147900,
+  "sourceHead": "5a3879187315f284e1689b9abf96126682ae0f9e",
+  "snapshotId": "fca57b7d-ce8f-4b8b-a0f1-6c6257adad12",
+  "objectCount": 56282,
   "importStatus": "completed",
   "steps": {
     "scan": "ok",
@@ -14,22 +14,22 @@
   },
   "consistencyResult": "pass",
   "build": {
-    "mode": "bytecode",
-    "fallback": false,
-    "reason": "compiled",
+    "mode": "source",
+    "fallback": true,
+    "reason": "compile-failed",
     "tool": "gradle",
     "jdk": 25,
     "javaVersion": "25.0.5.1",
     "javapVersion": "25.0.5.1",
-    "exitCode": 0,
-    "testExitCode": 0,
+    "exitCode": 1,
+    "testExitCode": null,
     "classFiles": {
-      "main": 12883,
-      "test": 2334,
-      "other": 71
+      "main": 0,
+      "test": 0,
+      "other": 0
     },
     "httpRepositories": null,
-    "transientRetry": null
+    "transientRetry": "retried-once"
   },
   "overall": "pass"
 }
