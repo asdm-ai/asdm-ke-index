@@ -2,17 +2,17 @@
   "schemaVersion": "pipeline-status-v1",
   "owner": "hibernate",
   "repo": "hibernate-orm",
-  "sourceHead": "c394605c332535fc8b1a2ebd292e58950b40091c",
-  "snapshotId": "e23cc11f-8874-4aae-a155-772976ea02fd",
-  "objectCount": 245608,
+  "sourceHead": "9bd08f2f7ce7d1047b32035ca37cd178ae0d8df4",
+  "snapshotId": "b7401fe5-31a9-4923-af81-1f33951239de",
+  "objectCount": 248368,
   "importStatus": "completed",
   "steps": {
     "scan": "ok",
-    "projection": "ok",
+    "projection": "failed",
     "metrics": "ok",
-    "consistency": "ok"
+    "consistency": "skipped"
   },
-  "consistencyResult": "pass",
+  "consistencyResult": "skipped",
   "build": {
     "mode": "bytecode",
     "fallback": false,
@@ -24,12 +24,12 @@
     "exitCode": 0,
     "testExitCode": 0,
     "classFiles": {
-      "main": 48643,
+      "main": 49424,
       "test": 0,
-      "other": 280
+      "other": 272
     },
     "httpRepositories": null,
     "transientRetry": null
   },
-  "overall": "pass"
+  "overall": "fail"
 }
