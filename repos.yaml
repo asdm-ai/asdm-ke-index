@@ -21,6 +21,7 @@
 #   D. 前后端配对 7——A 层仓的官方前端仓（配对聚合轮未启用，先单列为前端形态样本）
 #
 #   当前批次：4/4（41 仓全量落库——S0 铺底清单完成）——分批 push ≤10 新仓/批，批序即提交序
+#   在册变动：2026-12-05 下线 elunez/eladmin-web（skip——上游仓已不存在，见条目注记）；在册 40 仓，D 层 7 → 6
 # =============================================================================
 
 repos:
@@ -195,7 +196,11 @@ repos:
     # frontend-pair: YunaiV/ruoyi-vue-pro（前后端配对聚合用——扩展位占位）
   - owner: elunez
     repo: eladmin-web
-    skip: false
+    # 2026-12-05 下线：上游把前端并入主仓 elunez/eladmin（0d2a928「合并 JPA 前端源码到
+    # 主仓库」）后，原仓库地址已不存在（API 404；匿名 git 访问 401 → clone 阶段
+    # fatal: could not read Username——run #65 / #66 连续失败）。skip 的同时移除存量
+    # report / pipeline-status（census 按目录通配读取，留着会把 0.3.11 的旧报告聚合进来）
+    skip: true
     notes: "D·eladmin 官方前端（Vue2 + Element——JPA 系前端轨）"
     # frontend-pair: elunez/eladmin（前后端配对聚合用——扩展位占位）
   - owner: newbee-ltd
