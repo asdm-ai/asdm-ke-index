@@ -2,11 +2,11 @@
   "schemaVersion": "draft-v1",
   "implementation": "ke-index census.py (5.1.4: L2 aggregation + D2 cohort + per-repo pipeline validation roll-up + repo scale + scan mode + C3 calibers)",
   "status": "published",
-  "samples": 41,
+  "samples": 40,
   "gate": {
     "publishThreshold": 30,
     "privacyFloor": 5,
-    "statusReason": "N=41 >= 30（统计充分——发布分位）",
+    "statusReason": "N=40 >= 30（统计充分——发布分位）",
     "note": "publishThreshold 为统计充分性门槛（P2-D10）；privacyFloor 为 k-匿名隐私护栏（Schema §4.2）——两者显式区分，不混用"
   },
   "repos": [
@@ -137,8 +137,8 @@
       "repo": "nacos",
       "sourceId": "nacos",
       "snapshotId": "5aa52ed8-4a7d-4448-a8ee-e5dc07159cf6",
-      "objectCount": 57398,
-      "linkCount": 435601,
+      "objectCount": 69935,
+      "linkCount": 515239,
       "schemaVersion": "draft-v1",
       "fileCount": 7382,
       "javaFiles": 5442,
@@ -161,8 +161,8 @@
         "xml": 10815,
         "yaml": 2927
       },
-      "buildMode": "source",
-      "buildFallback": true,
+      "buildMode": "bytecode",
+      "buildFallback": false,
       "buildRecorded": true,
       "scaleFileCountMatch": true
     },
@@ -412,55 +412,28 @@
     },
     {
       "owner": "elunez",
-      "repo": "eladmin-web",
-      "sourceId": "eladmin-web",
-      "snapshotId": "d129c829-af5b-45e2-b5e4-15af7acb8ebf",
-      "objectCount": 538,
-      "linkCount": 1133,
-      "schemaVersion": "draft-v1",
-      "fileCount": 279,
-      "javaFiles": 0,
-      "lineCount": 18332,
-      "javaLines": 0,
-      "linesByLanguage": {
-        "css": 866,
-        "html": 15,
-        "javascript": 4550,
-        "json": 115,
-        "markdown": 84,
-        "other": 330,
-        "vue": 12345,
-        "yaml": 27
-      },
-      "buildMode": "source",
-      "buildFallback": false,
-      "buildRecorded": false,
-      "scaleFileCountMatch": true
-    },
-    {
-      "owner": "elunez",
       "repo": "eladmin",
       "sourceId": "eladmin",
-      "snapshotId": "fa981aa0-e41c-4560-9c13-25640b94229f",
-      "objectCount": 2094,
-      "linkCount": 6825,
+      "snapshotId": "3b4efe62-8b0d-4abd-b03e-dbec6edad614",
+      "objectCount": 2097,
+      "linkCount": 6838,
       "schemaVersion": "draft-v1",
-      "fileCount": 611,
+      "fileCount": 608,
       "javaFiles": 299,
-      "lineCount": 50062,
-      "javaLines": 26095,
+      "lineCount": 50341,
+      "javaLines": 26147,
       "linesByLanguage": {
-        "css": 1600,
+        "css": 1675,
         "html": 15,
-        "java": 26095,
+        "java": 26147,
         "javascript": 4685,
         "json": 124,
         "markdown": 219,
         "other": 540,
         "properties": 56,
-        "sql": 1019,
+        "sql": 1017,
         "template": 990,
-        "vue": 13761,
+        "vue": 13915,
         "xml": 555,
         "yaml": 403
       },
@@ -1027,20 +1000,20 @@
       "owner": "spring-projects",
       "repo": "spring-framework",
       "sourceId": "spring-framework",
-      "snapshotId": "9785754e-8b5b-4625-99fe-9c4b9d688f27",
-      "objectCount": 120590,
-      "linkCount": 597804,
+      "snapshotId": "f1d8bfc2-7a5c-4273-8281-0563e5db3081",
+      "objectCount": 120610,
+      "linkCount": 597884,
       "schemaVersion": "draft-v1",
-      "fileCount": 11403,
-      "javaFiles": 9245,
-      "lineCount": 1596087,
-      "javaLines": 1431201,
+      "fileCount": 11405,
+      "javaFiles": 9246,
+      "lineCount": 1596298,
+      "javaLines": 1431371,
       "linesByLanguage": {
         "css": 49,
         "gradle": 2033,
         "groovy": 311,
         "html": 44,
-        "java": 1431201,
+        "java": 1431371,
         "javascript": 40,
         "json": 567,
         "kotlin": 31949,
@@ -1050,7 +1023,7 @@
         "python": 10,
         "sql": 2625,
         "template": 886,
-        "xml": 18988,
+        "xml": 19029,
         "yaml": 1202
       },
       "buildMode": "bytecode",
@@ -1269,7 +1242,7 @@
       "label": "全链路贯通率",
       "domain": "A",
       "direction": "higher-better",
-      "N": 19,
+      "N": 18,
       "missing": 22,
       "missingRepos": [
         {
@@ -1361,7 +1334,7 @@
           "reason": "无 ApiEndpoint 对象（分母为 0，按口径降级）"
         }
       ],
-      "mean": 0.052632,
+      "mean": 0.055556,
       "percentiles": {
         "p25": 0.0,
         "p50": 0.0,
@@ -1376,7 +1349,7 @@
       "label": "前后端断链率",
       "domain": "A",
       "direction": "lower-better",
-      "N": 19,
+      "N": 18,
       "missing": 22,
       "missingRepos": [
         {
@@ -1468,7 +1441,7 @@
           "reason": "无 ApiEndpoint 对象（纯后端仓库——按口径置空）"
         }
       ],
-      "mean": 0.894155,
+      "mean": 0.888275,
       "percentiles": {
         "p25": 1.0,
         "p50": 1.0,
@@ -1484,7 +1457,7 @@
       "domain": "A",
       "direction": "lower-better",
       "N": 29,
-      "missing": 12,
+      "missing": 11,
       "missingRepos": [
         {
           "repo": "BroadleafCommerce/BroadleafCommerce",
@@ -1492,10 +1465,6 @@
         },
         {
           "repo": "apache/dubbo",
-          "reason": "无 Table 对象（分母为 0）"
-        },
-        {
-          "repo": "elunez/eladmin-web",
           "reason": "无 Table 对象（分母为 0）"
         },
         {
@@ -1551,7 +1520,7 @@
       "domain": "A",
       "direction": "higher-better",
       "N": 29,
-      "missing": 12,
+      "missing": 11,
       "missingRepos": [
         {
           "repo": "BroadleafCommerce/BroadleafCommerce",
@@ -1559,10 +1528,6 @@
         },
         {
           "repo": "apache/dubbo",
-          "reason": "无 Table 对象（分母为 0）"
-        },
-        {
-          "repo": "elunez/eladmin-web",
           "reason": "无 Table 对象（分母为 0）"
         },
         {
@@ -1618,12 +1583,8 @@
       "domain": "B",
       "direction": "lower-better",
       "N": 33,
-      "missing": 8,
+      "missing": 7,
       "missingRepos": [
-        {
-          "repo": "elunez/eladmin-web",
-          "reason": "无 Package 对象（分母为 0）"
-        },
         {
           "repo": "jeecgboot/jeecgboot-vue3",
           "reason": "无 Package 对象（分母为 0）"
@@ -1653,7 +1614,7 @@
           "reason": "无 Package 对象（分母为 0）"
         }
       ],
-      "mean": 0.246188,
+      "mean": 0.246119,
       "percentiles": {
         "p25": 0.090909,
         "p50": 0.212598,
@@ -1668,7 +1629,7 @@
       "label": "循环依赖密度（前端）",
       "domain": "B",
       "direction": "lower-better",
-      "N": 28,
+      "N": 27,
       "missing": 13,
       "missingRepos": [
         {
@@ -1724,11 +1685,11 @@
           "reason": "无 Module 对象（纯后端仓库——按口径置空）"
         }
       ],
-      "mean": 0.008137,
+      "mean": 0.008438,
       "percentiles": {
         "p25": 0.0,
         "p50": 0.0,
-        "p75": 0.0,
+        "p75": 0.002799,
         "p90": 0.011538
       },
       "percentileMethod": "nearest-rank (Schema §4.2)"
@@ -1740,12 +1701,8 @@
       "domain": "B",
       "direction": "interval",
       "N": 33,
-      "missing": 8,
+      "missing": 7,
       "missingRepos": [
-        {
-          "repo": "elunez/eladmin-web",
-          "reason": "无 Package 对象（分母为 0）"
-        },
         {
           "repo": "jeecgboot/jeecgboot-vue3",
           "reason": "无 Package 对象（分母为 0）"
@@ -1775,7 +1732,7 @@
           "reason": "无 Package 对象（分母为 0）"
         }
       ],
-      "mean": 5.090642,
+      "mean": 5.089355,
       "percentiles": {
         "p25": 2.3617,
         "p50": 4.3008,
@@ -1791,12 +1748,8 @@
       "domain": "B",
       "direction": "lower-better",
       "N": 33,
-      "missing": 8,
+      "missing": 7,
       "missingRepos": [
-        {
-          "repo": "elunez/eladmin-web",
-          "reason": "无 Class 对象（分母为 0）"
-        },
         {
           "repo": "jeecgboot/jeecgboot-vue3",
           "reason": "无 Class 对象（分母为 0）"
@@ -1826,10 +1779,10 @@
           "reason": "无 Class 对象（分母为 0）"
         }
       ],
-      "mean": 0.032655,
+      "mean": 0.032536,
       "percentiles": {
         "p25": 0.004237,
-        "p50": 0.022337,
+        "p50": 0.022334,
         "p75": 0.032496,
         "p90": 0.079646
       },
@@ -1841,7 +1794,7 @@
       "label": "组件耦合度",
       "domain": "B",
       "direction": "lower-better",
-      "N": 18,
+      "N": 17,
       "missing": 23,
       "missingRepos": [
         {
@@ -1937,11 +1890,11 @@
           "reason": "无 Component 对象（纯后端仓库——按口径置空）"
         }
       ],
-      "mean": 0.357167,
+      "mean": 0.351129,
       "percentiles": {
         "p25": 0.0503,
         "p50": 0.2294,
-        "p75": 0.4545,
+        "p75": 0.3409,
         "p90": 1.0051
       },
       "percentileMethod": "nearest-rank (Schema §4.2)"
@@ -1953,7 +1906,7 @@
       "domain": "C",
       "direction": "interval",
       "N": 1,
-      "missing": 40,
+      "missing": 39,
       "missingRepos": [
         {
           "repo": "Activiti/Activiti",
@@ -2009,10 +1962,6 @@
         },
         {
           "repo": "elunez/eladmin",
-          "reason": "无贯通链（全部 API 闭包未到达带表映射的 Mapper——跳数分布分母为 0）"
-        },
-        {
-          "repo": "elunez/eladmin-web",
           "reason": "无贯通链（全部 API 闭包未到达带表映射的 Mapper——跳数分布分母为 0）"
         },
         {
@@ -2128,12 +2077,8 @@
       "domain": "C",
       "direction": "lower-better",
       "N": 33,
-      "missing": 8,
+      "missing": 7,
       "missingRepos": [
-        {
-          "repo": "elunez/eladmin-web",
-          "reason": "无 complexity 非 null 的 Method（分母为 0）"
-        },
         {
           "repo": "jeecgboot/jeecgboot-vue3",
           "reason": "无 complexity 非 null 的 Method（分母为 0）"
@@ -2179,12 +2124,8 @@
       "domain": "C",
       "direction": "higher-better",
       "N": 33,
-      "missing": 8,
+      "missing": 7,
       "missingRepos": [
-        {
-          "repo": "elunez/eladmin-web",
-          "reason": "无 Method 对象（分母为 0）"
-        },
         {
           "repo": "jeecgboot/jeecgboot-vue3",
           "reason": "无 Method 对象（分母为 0）"
@@ -2214,7 +2155,7 @@
           "reason": "无 Method 对象（分母为 0）"
         }
       ],
-      "mean": 0.089119,
+      "mean": 0.086976,
       "percentiles": {
         "p25": 0.004043,
         "p50": 0.035333,
@@ -2227,12 +2168,8 @@
           "id": "allMethods",
           "label": "全部方法",
           "N": 33,
-          "missing": 8,
+          "missing": 7,
           "missingRepos": [
-            {
-              "repo": "elunez/eladmin-web",
-              "reason": "无 Method 对象（分母为 0）"
-            },
             {
               "repo": "jeecgboot/jeecgboot-vue3",
               "reason": "无 Method 对象（分母为 0）"
@@ -2263,7 +2200,7 @@
             }
           ],
           "published": true,
-          "mean": 0.089119,
+          "mean": 0.086976,
           "percentiles": {
             "p25": 0.004043,
             "p50": 0.035333,
@@ -2277,12 +2214,8 @@
           "id": "sourceAnchored",
           "label": "有源码方法体",
           "N": 33,
-          "missing": 8,
+          "missing": 7,
           "missingRepos": [
-            {
-              "repo": "elunez/eladmin-web",
-              "reason": "无 Method 对象（分母为 0）"
-            },
             {
               "repo": "jeecgboot/jeecgboot-vue3",
               "reason": "无 Method 对象（分母为 0）"
@@ -2313,10 +2246,10 @@
             }
           ],
           "published": true,
-          "mean": 0.122065,
+          "mean": 0.122061,
           "percentiles": {
             "p25": 0.004648,
-            "p50": 0.068287,
+            "p50": 0.068129,
             "p75": 0.178953,
             "p90": 0.331081
           },
@@ -2332,12 +2265,8 @@
       "domain": "C",
       "direction": "lower-better",
       "N": 33,
-      "missing": 8,
+      "missing": 7,
       "missingRepos": [
-        {
-          "repo": "elunez/eladmin-web",
-          "reason": "无 Method 对象（分母为 0）"
-        },
         {
           "repo": "jeecgboot/jeecgboot-vue3",
           "reason": "无 Method 对象（分母为 0）"
@@ -2370,7 +2299,7 @@
       "mean": 0.005123,
       "percentiles": {
         "p25": 0.001379,
-        "p50": 0.003472,
+        "p50": 0.003464,
         "p75": 0.007173,
         "p90": 0.014113
       },
@@ -2383,7 +2312,7 @@
       "domain": "D",
       "direction": "higher-better",
       "N": 5,
-      "missing": 36,
+      "missing": 35,
       "missingRepos": [
         {
           "repo": "Activiti/Activiti",
@@ -2436,10 +2365,6 @@
         {
           "repo": "elunez/eladmin",
           "reason": "策略框架命中依赖无可判定版本（全仓可判定版本 20 个均不匹配策略表）"
-        },
-        {
-          "repo": "elunez/eladmin-web",
-          "reason": "无可判定版本（策略框架命中 0 或全部空串/占位——分母为 0，按口径置空）"
         },
         {
           "repo": "flowable/flowable-engine",
@@ -2541,54 +2466,44 @@
     }
   },
   "validation": {
-    "reposWithStatus": 41,
-    "expectedRepos": 41,
+    "reposWithStatus": 40,
+    "expectedRepos": 40,
     "reconciled": true,
     "missingRepos": [],
     "ok": true,
     "overall": {
       "pass": 40,
-      "fail": 1
+      "fail": 0
     },
     "steps": {
       "scan": {
         "ok": 40,
-        "failed": 1,
+        "failed": 0,
         "skipped": 0
       },
       "projection": {
         "ok": 40,
         "failed": 0,
-        "skipped": 1
+        "skipped": 0
       },
       "metrics": {
         "ok": 40,
         "failed": 0,
-        "skipped": 1
+        "skipped": 0
       },
       "consistency": {
         "ok": 40,
         "failed": 0,
-        "skipped": 1
+        "skipped": 0
       }
     },
     "consistencyResult": {
       "pass": 40,
       "mismatch": 0,
       "error": 0,
-      "skipped": 1
+      "skipped": 0
     },
-    "failedRepos": [
-      {
-        "repo": "elunez/eladmin-web",
-        "failedSteps": [
-          "scan:failed",
-          "projection:skipped",
-          "metrics:skipped",
-          "consistency:skipped"
-        ]
-      }
-    ],
+    "failedRepos": [],
     "basis": "pipeline-status/{owner}/{repo}.json（scan job ⑤ annotate 确定性产物）——单仓失败不阻断聚合：reports 区聚合成功产物，本区汇总全部仓子步结论；reconciled=true 时另与扫描矩阵对账（missingRepos 非空即 ok=false）"
   },
   "cohort": {
@@ -2669,12 +2584,12 @@
       "direction": "none",
       "metrics": {
         "fileCount": {
-          "N": 41,
+          "N": 40,
           "missing": 0,
           "missingRepos": [],
           "min": 59,
           "max": 27937,
-          "mean": 5015.829268,
+          "mean": 5134.225,
           "percentiles": {
             "p25": 407,
             "p50": 1424,
@@ -2683,12 +2598,12 @@
           }
         },
         "javaFiles": {
-          "N": 41,
+          "N": 40,
           "missing": 0,
           "missingRepos": [],
           "min": 0,
           "max": 19481,
-          "mean": 3078.585366,
+          "mean": 3155.575,
           "percentiles": {
             "p25": 77,
             "p50": 533,
@@ -2697,26 +2612,26 @@
           }
         },
         "lineCount": {
-          "N": 41,
+          "N": 40,
           "missing": 0,
           "missingRepos": [],
           "min": 10854,
           "max": 2752717,
-          "mean": 627000.195122,
+          "mean": 642229.15,
           "percentiles": {
-            "p25": 50062,
+            "p25": 50341,
             "p50": 173262,
             "p75": 941407,
             "p90": 1636650
           }
         },
         "javaLines": {
-          "N": 41,
+          "N": 40,
           "missing": 0,
           "missingRepos": [],
           "min": 0,
           "max": 2349970,
-          "mean": 389675.390244,
+          "mean": 399422.825,
           "percentiles": {
             "p25": 5581,
             "p50": 85434,
@@ -2726,7 +2641,7 @@
         }
       },
       "fileCountMatch": {
-        "match": 33,
+        "match": 32,
         "mismatch": 8,
         "unknown": 0,
         "mismatchRepos": [
@@ -2755,6 +2670,7 @@
           "BroadleafCommerce/BroadleafCommerce",
           "YunaiV/ruoyi-vue-pro",
           "alibaba/druid",
+          "alibaba/nacos",
           "apache/dubbo",
           "apache/fineract",
           "apache/rocketmq",
@@ -2784,8 +2700,6 @@
           "yangzongzhuan/RuoYi-Vue"
         ],
         "source": [
-          "alibaba/nacos",
-          "elunez/eladmin-web",
           "elunez/eladmin",
           "jeecgboot/jeecgboot-vue3",
           "macrozheng/mall-admin-web",
@@ -2797,11 +2711,9 @@
         ]
       },
       "sourceFallback": [
-        "alibaba/nacos",
         "elunez/eladmin"
       ],
       "noRecord": [
-        "elunez/eladmin-web",
         "jeecgboot/jeecgboot-vue3",
         "macrozheng/mall-admin-web",
         "newbee-ltd/newbee-mall-vue3-app",
