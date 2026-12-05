@@ -16,17 +16,18 @@ set -euo pipefail
 
 : "${KE_API_KEY:?KE_API_KEY is required}"
 KE_SERVER_URL="${KE_SERVER_URL:-https://console.kengine.ai}"
-# 版本锚点随生产发版联动升级（R6）：0.3.12 = 1.3.9-1204-002（ke 的 aos 兼容别名 +
-# Skill CLI 就绪检查与运行模式控制；Hotfix-29 投影内存护栏相对判据；服务端最低
-# CLI 版本同步抬到 0.3.12——旧版 CLI 的注册/心跳会被 409 拒绝）
-# （0.3.11 = 1.3.9-1201-001（快照删除异步化 + 控制台回收入口 + 每小时全表兜底回收）；
+# 版本锚点随生产发版联动升级（R6）：0.3.13 = 1.3.12-1205-001（投影保留控制 +
+# 迁移 V16；服务端最低 CLI 版本同步抬到 0.3.13——旧版 CLI 的注册/心跳会被 409 拒绝）
+# （0.3.12 = 1.3.9-1204-002（ke 的 aos 兼容别名 + Skill CLI 就绪检查与运行模式控制；
+#   Hotfix-29 投影内存护栏相对判据；服务端最低 CLI 版本同步抬到 0.3.12）；
+#   0.3.11 = 1.3.9-1201-001（快照删除异步化 + 控制台回收入口 + 每小时全表兜底回收）；
 #   0.3.10 = 1.3.9-1125-002（0→1 执行计划 B1/B2——投影并发治理 + deferProjection +
 #   ke project + fetch failed 自愈）；
 #   0.3.9 = 1.3.9-1122-001（Part02 第二轮 Hotfix-5/6/7/9）；
 #   0.3.8 = 1.3.9-1121-002 applyOpsMysql spread 爆栈修复——Hotfix-4；
 #   @TableName / BaseMapper 泛型 / @Select 注解三轨——A3/A4 口径修正；0.3.4 重扫
 #   run 43804026050 发现渐进轨伪投影缺 MP 三字段后递增重发，0.3.4 制品已放量不覆盖）
-EXPECTED_VERSION="${EXPECTED_CLI_VERSION:-0.3.12}"
+EXPECTED_VERSION="${EXPECTED_CLI_VERSION:-0.3.13}"
 DEST="${1:-$PWD/ke-cli}"
 
 if command -v shasum >/dev/null 2>&1; then
