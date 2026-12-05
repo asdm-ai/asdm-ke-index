@@ -2,7 +2,7 @@
 
 [English](PIPELINE.md) | 简体中文
 
-[参考线](../README_zh-cn.md)背后的 41 个系统是如何被扫描、度量和复核的。当前基线：run #63（`46263587349`），2026-11-29T12:41:26Z 至 2026-11-29T17:21:28Z UTC（4h 40m 02s）。
+[参考线](../README_zh-cn.md)背后的 40 个系统是如何被扫描、度量和复核的。当前基线：run #67（`47529222394`），2026-12-05T14:12:40Z 至 2026-12-05T15:20:42Z UTC（1h 08m 02s）。
 
 ## 目录结构
 
@@ -10,7 +10,7 @@
 |---|---|
 | `repos.yaml` | 扫描清单（owner/repo/branch/skip/notes，notes 首字符为分层字母） |
 | `.github/workflows/scan.yml` | 批量扫描 workflow（matrix，按仓穿行，`max-parallel: 1`） |
-| `scripts/install-cli.sh` | 下载 KE CLI（manifest latest + sha256 对账 + 版本断言，当前锚 `0.3.10`） |
+| `scripts/install-cli.sh` | 下载 KE CLI（manifest latest + sha256 对账 + 版本断言，当前锚 `0.3.13`） |
 | `scripts/preflight-skip.sh` | 零漂移短路（远端 HEAD 与 report 新鲜度命中即整仓跳过） |
 | `scripts/scan-one.sh` | 单仓扫描：clone 后 `ke import start`（默认 `--defer-projection`） |
 | `scripts/repo-scale.py` | 仓规模采集（文件数 / 行数，分语言），clone 之后立即执行 |
@@ -60,19 +60,19 @@ census           聚合成功产物，汇总全部仓子步结论，并与扫描
 
 ## 核对了什么、没核对什么
 
-- **管线子步。**四个子步 41/41 全部完成，失败 0 个。
+- **管线子步。**四个子步 40/40 全部完成，失败 0 个。
 - **链路类指标。**第 4 步只覆盖链路类指标，不能作为 README 上已发布参考线的证据；后者的复核情况见 [docs/METRICS_zh-cn.md](METRICS_zh-cn.md)。
-- **文件数。**规模采集的文件数与服务端 `Repository.fileCount` 在 33/41 个仓上一致（不一致 8，未知 0）。
+- **文件数。**规模采集的文件数与服务端 `Repository.fileCount` 在 32/40 个仓上一致（不一致 8，未知 0）。
 - **对账。**每个扫描步骤末行的 `objectCount` 与平台快照列表一致，各仓 report 与 pipeline-status 的 snapshotId / objectCount / sourceHead 三者一致。
 
 ## census 守门
 
 | 项 | 值 |
 |---|---|
-| 已收录样本 | **41** |
+| 已收录样本 | **40** |
 | 发布门槛（统计充分性） | 总样本 N ≥ 30 即状态 `published` |
 | 隐私护栏（k-匿名单指标级） | 切片 N < 5 不出分位 |
-| validation | 四子步 ok 41/41；consistency pass 41 / mismatch 0；与扫描矩阵对账，缺失 0 |
+| validation | 四子步 ok 40/40；consistency pass 40 / mismatch 0；与扫描矩阵对账，缺失 0 |
 
 > 该门槛作用在总样本上。具体哪些参考线在 README 上发布，由 [docs/METRICS_zh-cn.md](METRICS_zh-cn.md) 的逐条规则决定，并在生成本文档时强制检查。
 
@@ -102,4 +102,4 @@ bash scripts/scan-one.sh
 - 判别：force 轨 summary `status == "completed"`（重建）；默认轨同 HEAD 为 `"skipped"`（数值不变）。
 - 口径分界：force 重扫 commit 即口径前后的自然分界（git 历史可追溯）。
 
-[基线扫描记录](https://github.com/asdm-ai/asdm-ke-index/actions/runs/46263587349)
+[基线扫描记录](https://github.com/asdm-ai/asdm-ke-index/actions/runs/47529222394)

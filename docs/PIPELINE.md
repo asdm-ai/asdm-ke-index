@@ -2,7 +2,7 @@
 
 English | [简体中文](PIPELINE_zh-cn.md)
 
-How the 41 systems behind the [reference lines](../README.md) are scanned, measured and checked. Current baseline: run #63 (`46263587349'), 2026-11-29T12:41:26Z to 2026-11-29T17:21:28Z UTC (4h 40m 02s).
+How the 40 systems behind the [reference lines](../README.md) are scanned, measured and checked. Current baseline: run #67 (`47529222394'), 2026-12-05T14:12:40Z to 2026-12-05T15:20:42Z UTC (1h 08m 02s).
 
 ## Directory layout
 
@@ -10,7 +10,7 @@ How the 41 systems behind the [reference lines](../README.md) are scanned, measu
 |---|---|
 | `repos.yaml` | Scan list (owner / repo / branch / skip / notes; the first character of `notes` is the tier letter) |
 | `.github/workflows/scan.yml` | Batch scan workflow (matrix, one repo at a time, `max-parallel: 1`) |
-| `scripts/install-cli.sh` | Downloads the KE CLI (manifest latest + sha256 check + version assertion, currently `0.3.10`) |
+| `scripts/install-cli.sh` | Downloads the KE CLI (manifest latest + sha256 check + version assertion, currently `0.3.13`) |
 | `scripts/preflight-skip.sh` | Zero-drift short circuit (skips the whole repo when the remote HEAD and the report freshness both match) |
 | `scripts/scan-one.sh` | Single-repo scan: clone, then `ke import start` (default `--defer-projection`) |
 | `scripts/repo-scale.py` | Repository scale collection (file count / lines, by language), run right after the clone |
@@ -60,19 +60,19 @@ Method and link counts are not comparable between the two modes.
 
 ## What is checked, and what is not
 
-- **Pipeline steps.** All four steps completed for 41 of 41 repositories; failed: 0.
+- **Pipeline steps.** All four steps completed for 40 of 40 repositories; failed: 0.
 - **Chain metrics.** The consistency step (step 4) covers the chain metrics only. It is not evidence for the reference lines published on the README; their cross-checks are listed in [docs/METRICS.md](METRICS.md).
-- **File counts.** The scale collector's file count matches the server's `Repository.fileCount` for 33 of 41 repositories (mismatch 8, unknown 0).
+- **File counts.** The scale collector's file count matches the server's `Repository.fileCount` for 32 of 40 repositories (mismatch 8, unknown 0).
 - **Reconciliation.** The `objectCount` on the last line of each scan step matches the platform's snapshot list, and snapshotId / objectCount / sourceHead agree across the report and pipeline-status of each repo.
 
 ## Census gating
 
 | Item | Value |
 |---|---|
-| Samples included | **41** |
+| Samples included | **40** |
 | Publish threshold (statistical sufficiency) | total N ≥ 30 gives status `published` |
 | Privacy guard (k-anonymity) | slices with N < 5 get no percentiles |
-| validation | 41/41 four steps ok; consistency pass 41 / mismatch 0; reconciled with the scan matrix, missing 0 |
+| validation | 40/40 four steps ok; consistency pass 40 / mismatch 0; reconciled with the scan matrix, missing 0 |
 
 > The threshold applies to the total sample. Which individual lines are published on the README is decided by the per-line rule in [docs/METRICS.md](METRICS.md), which this documentation enforces at generation time.
 
@@ -102,4 +102,4 @@ bash scripts/scan-one.sh
 - Telling them apart: the force track's summary has `status == "completed"` (rebuilt); the default track with the same HEAD has `"skipped"` (values unchanged).
 - Boundary: the force rescan commit is the natural boundary between the old and new metric definitions (traceable in git history).
 
-[Baseline scan run](https://github.com/asdm-ai/asdm-ke-index/actions/runs/46263587349)
+[Baseline scan run](https://github.com/asdm-ai/asdm-ke-index/actions/runs/47529222394)
