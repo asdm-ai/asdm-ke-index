@@ -5,15 +5,15 @@
   "repo": "spring-framework",
   "sourceId": "spring-framework",
   "snapshot": {
-    "snapshotId": "f30f88a7-18c1-44bd-84f3-e56029666cd7",
+    "snapshotId": "9785754e-8b5b-4625-99fe-9c4b9d688f27",
     "status": "complete",
     "sourceVersion": "ced0465389d4f53bf05d858017a274ac957d669d",
     "sourceHead": "ced0465389d4f53bf05d858017a274ac957d669d",
     "objectCount": 120590,
     "linkCount": 597804,
-    "completedAt": "2026-12-04T05:41:09.936Z"
+    "completedAt": "2026-12-05T06:37:09.776Z"
   },
-  "cliVersion": "0.3.12",
+  "cliVersion": "0.3.13",
   "metrics": {
     "A3": {
       "id": "A3",
@@ -25,9 +25,9 @@
       "numerator": 14,
       "denominator": 15,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Table --all --field id,name,matchedEntityClass --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace,mappedTableIds --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Table --all --field id,name,matchedEntityClass --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace,mappedTableIds --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ]
     },
     "A4": {
@@ -40,9 +40,9 @@
       "numerator": 1,
       "denominator": 15,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Table --all --field id,name,matchedEntityClass --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace,mappedTableIds --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Table --all --field id,name,matchedEntityClass --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Mapper --all --field id,namespace,mappedTableIds --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "evidence": {
         "mapperEdgeOnly": 0,
@@ -60,8 +60,8 @@
       "numerator": 411,
       "denominator": 830,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Package --all --field id,dependsOnPackageIds --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Package --all --field id,dependsOnPackageIds --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "sccCount": 17,
       "sccs": [
@@ -573,8 +573,8 @@
       "numerator": 6976,
       "denominator": 830,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Package --all --field id,dependsOnPackageIds --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Package --all --field id,dependsOnPackageIds --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ]
     },
     "B1.frontend": {
@@ -587,8 +587,8 @@
       "numerator": 0,
       "denominator": 10,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Module --all --field id,importedModuleIds --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Module --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Module --all --field id,importedModuleIds --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Module --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "sccCount": 0
     },
@@ -602,9 +602,9 @@
       "numerator": 422,
       "denominator": 18892,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Class --all --field id,lineCount --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Class --all --field id,lineCount --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "threshold": "lineCount > 500",
       "top": [
@@ -630,7 +630,7 @@
         }
       ],
       "crossCheck": {
-        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
+        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --where 'lineCount>500' --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
         "serverCount": 422,
         "match": true
       }
@@ -644,8 +644,8 @@
       "value": 2,
       "denominator": 79590,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,lineCount,complexity --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,lineCount,complexity --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "percentiles": {
         "p25": 1,
@@ -678,7 +678,7 @@
         }
       ],
       "crossCheck": {
-        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
+        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
         "serverCount": 79590,
         "match": true
       }
@@ -693,9 +693,9 @@
       "numerator": 24756,
       "denominator": 98287,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,isTest,testType --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,isTest,testType --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "testTypes": {
         "UnitTest": 24703,
@@ -723,7 +723,7 @@
       },
       "scanMode": "bytecode",
       "crossCheck": {
-        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
+        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'isTest=true' --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
         "serverCount": 24756,
         "match": true
       }
@@ -738,10 +738,10 @@
       "numerator": 203,
       "denominator": 80210,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount>80' --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount=0' --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,lineCount --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount>80' --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount=0' --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Method --all --field id,lineCount --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "threshold": "lineCount > 80",
       "excludedFromDenominator": {
@@ -771,7 +771,7 @@
         }
       ],
       "crossCheck": {
-        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount>80' --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
+        "command": "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where 'lineCount>80' --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
         "serverCount": 203,
         "match": true
       }
@@ -785,20 +785,20 @@
       "value": 120590,
       "commands": [
         "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" snapshot list --repo spring-framework",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Repository --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Interface --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Dependency --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Mapper --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Module --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Component --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Function --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Store --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Route --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Repository --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Package --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Class --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Interface --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Dependency --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Table --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Mapper --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Module --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Component --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Function --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Store --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Route --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "typeCounts": {
         "Repository": 1,
@@ -872,7 +872,7 @@
         "bytes": 57639361,
         "commands": [
           "python3 scripts/repo-scale.py --repo <clone> --out <file>  # scan-one.sh clone 后 / scale-backfill.py 检出 snapshot.sourceHead 后执行",
-          "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Repository --all --field id,fileCount --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+          "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Repository --all --field id,fileCount --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
         ],
         "serverFileCount": 11403,
         "fileCountMatch": true
@@ -889,7 +889,7 @@
       "value": null,
       "reason": "无 ApiEndpoint 对象（分母为 0，按口径降级）",
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "evidence": {
         "apiEndpointCount": 0
@@ -904,7 +904,7 @@
       "value": null,
       "reason": "无 ApiEndpoint 对象（纯后端仓库——按口径置空）",
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count ApiEndpoint --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "evidence": {
         "apiEndpointCount": 0
@@ -919,7 +919,7 @@
       "value": null,
       "reason": "无 Component 对象（纯后端仓库——按口径置空）",
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Component --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Component --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "evidence": {
         "componentCount": 0
@@ -946,7 +946,7 @@
       "value": null,
       "reason": "策略框架命中依赖无可判定版本（全仓可判定版本 4 个均不匹配策略表）",
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Dependency --all --field id,name,version,scope --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Dependency --all --field id,name,version,scope --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "evidence": {
         "total": 14,
@@ -1023,7 +1023,7 @@
       ],
       "evidence": {
         "completeSnapshotCount": 1,
-        "previousReportSnapshot": "d66ade56-80e1-4c04-8b2b-f337bec03e4c"
+        "previousReportSnapshot": "f30f88a7-18c1-44bd-84f3-e56029666cd7"
       }
     }
   },
@@ -1038,8 +1038,8 @@
       "numerator": 18697,
       "denominator": 98287,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7",
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27",
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" count Method --where complexity --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "calibers": {
         "allMethods": {
@@ -1064,7 +1064,7 @@
       "numerator": 7,
       "denominator": 14,
       "commands": [
-        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Dependency --all --field id,name,version,scope --snapshot f30f88a7-18c1-44bd-84f3-e56029666cd7"
+        "ke --mode server --url \"$KE_SERVER_URL\" --token \"$KE_API_KEY\" query Dependency --all --field id,name,version,scope --snapshot 9785754e-8b5b-4625-99fe-9c4b9d688f27"
       ],
       "placeholderVersionCount": 3
     },
